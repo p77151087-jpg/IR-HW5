@@ -1,0 +1,12 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "documents": 21578,
+    "pairs": 1911747,
+    "postings": 1317470,
+    "vocabulary": 66599,
+    "bytes": 7865741,
+    "reason": "end_of_input"
+  }
+]

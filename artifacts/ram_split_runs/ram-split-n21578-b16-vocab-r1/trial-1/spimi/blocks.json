@@ -1,0 +1,24 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 16777229,
+    "documents": 14793,
+    "tokens": 1321302,
+    "postings": 910608,
+    "vocabulary": 54713,
+    "file_bytes": 5534352
+  },
+  {
+    "block": 2,
+    "file": "partial/block-00002.jsonl",
+    "reason": "end_of_input",
+    "block_bytes": 8930978,
+    "documents": 6785,
+    "tokens": 590445,
+    "postings": 406865,
+    "vocabulary": 35240,
+    "file_bytes": 2932941
+  }
+]

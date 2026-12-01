@@ -1,0 +1,167 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1446,
+    "tokens": 128707,
+    "postings": 88311,
+    "vocabulary": 14999,
+    "file_bytes": 510037
+  },
+  {
+    "block": 2,
+    "file": "partial/block-00002.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388620,
+    "documents": 1523,
+    "tokens": 128668,
+    "postings": 89015,
+    "vocabulary": 15048,
+    "file_bytes": 588282
+  },
+  {
+    "block": 3,
+    "file": "partial/block-00003.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388620,
+    "documents": 1389,
+    "tokens": 128735,
+    "postings": 88416,
+    "vocabulary": 14849,
+    "file_bytes": 583400
+  },
+  {
+    "block": 4,
+    "file": "partial/block-00004.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1366,
+    "tokens": 128747,
+    "postings": 88184,
+    "vocabulary": 14473,
+    "file_bytes": 578509
+  },
+  {
+    "block": 5,
+    "file": "partial/block-00005.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1430,
+    "tokens": 128715,
+    "postings": 88334,
+    "vocabulary": 14791,
+    "file_bytes": 582371
+  },
+  {
+    "block": 6,
+    "file": "partial/block-00006.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388620,
+    "documents": 1433,
+    "tokens": 128713,
+    "postings": 89008,
+    "vocabulary": 15004,
+    "file_bytes": 587909
+  },
+  {
+    "block": 7,
+    "file": "partial/block-00007.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1342,
+    "tokens": 128759,
+    "postings": 88005,
+    "vocabulary": 14592,
+    "file_bytes": 578802
+  },
+  {
+    "block": 8,
+    "file": "partial/block-00008.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1328,
+    "tokens": 128766,
+    "postings": 88354,
+    "vocabulary": 14968,
+    "file_bytes": 668297
+  },
+  {
+    "block": 9,
+    "file": "partial/block-00009.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388620,
+    "documents": 1489,
+    "tokens": 128685,
+    "postings": 88674,
+    "vocabulary": 14984,
+    "file_bytes": 674724
+  },
+  {
+    "block": 10,
+    "file": "partial/block-00010.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1628,
+    "tokens": 128616,
+    "postings": 90695,
+    "vocabulary": 16954,
+    "file_bytes": 706752
+  },
+  {
+    "block": 11,
+    "file": "partial/block-00011.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1506,
+    "tokens": 128677,
+    "postings": 89458,
+    "vocabulary": 16793,
+    "file_bytes": 697531
+  },
+  {
+    "block": 12,
+    "file": "partial/block-00012.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1336,
+    "tokens": 128762,
+    "postings": 86416,
+    "vocabulary": 15148,
+    "file_bytes": 662761
+  },
+  {
+    "block": 13,
+    "file": "partial/block-00013.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388620,
+    "documents": 1253,
+    "tokens": 128803,
+    "postings": 88551,
+    "vocabulary": 14853,
+    "file_bytes": 672813
+  },
+  {
+    "block": 14,
+    "file": "partial/block-00014.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 8388648,
+    "documents": 1532,
+    "tokens": 128664,
+    "postings": 90235,
+    "vocabulary": 15298,
+    "file_bytes": 687303
+  },
+  {
+    "block": 15,
+    "file": "partial/block-00015.jsonl",
+    "reason": "end_of_input",
+    "block_bytes": 7090544,
+    "documents": 1590,
+    "tokens": 109730,
+    "postings": 75946,
+    "vocabulary": 13872,
+    "file_bytes": 587620
+  }
+]

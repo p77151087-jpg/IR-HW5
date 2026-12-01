@@ -1,0 +1,7 @@
+﻿trial,method,capacity,capacity_unit,build_seconds,peak_rss_bytes,blocks,merge_passes
+1,bsbi,125000,term-document pairs,13.905948400031775,95932416,16,1
+1,spimi,2000000,posting entries,5.883109699992929,90349568,1,0
+2,spimi,2000000,posting entries,5.7312864000559784,91996160,1,0
+2,bsbi,125000,term-document pairs,14.623492799990345,94134272,16,1
+3,bsbi,125000,term-document pairs,13.644944700004999,96444416,16,1
+3,spimi,2000000,posting entries,5.579810500028543,90374144,1,0

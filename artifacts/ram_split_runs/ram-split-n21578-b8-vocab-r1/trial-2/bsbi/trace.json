@@ -1,0 +1,97 @@
+{
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl",
+        "partial/block-00003.jsonl",
+        "partial/block-00004.jsonl",
+        "partial/block-00005.jsonl",
+        "partial/block-00006.jsonl",
+        "partial/block-00007.jsonl",
+        "partial/block-00008.jsonl",
+        "partial/block-00009.jsonl",
+        "partial/block-00010.jsonl",
+        "partial/block-00011.jsonl",
+        "partial/block-00012.jsonl",
+        "partial/block-00013.jsonl",
+        "partial/block-00014.jsonl",
+        "partial/block-00015.jsonl",
+        "partial/block-00016.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 4261171
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00017.jsonl",
+        "partial/block-00018.jsonl",
+        "partial/block-00019.jsonl",
+        "partial/block-00020.jsonl",
+        "partial/block-00021.jsonl",
+        "partial/block-00022.jsonl",
+        "partial/block-00023.jsonl",
+        "partial/block-00024.jsonl",
+        "partial/block-00025.jsonl",
+        "partial/block-00026.jsonl",
+        "partial/block-00027.jsonl",
+        "partial/block-00028.jsonl",
+        "partial/block-00029.jsonl",
+        "partial/block-00030.jsonl",
+        "partial/block-00031.jsonl",
+        "partial/block-00032.jsonl"
+      ],
+      "output_file": "merge/pass-01-00002.jsonl",
+      "bytes": 2220897
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00033.jsonl",
+        "partial/block-00034.jsonl",
+        "partial/block-00035.jsonl",
+        "partial/block-00036.jsonl",
+        "partial/block-00037.jsonl",
+        "partial/block-00038.jsonl",
+        "partial/block-00039.jsonl",
+        "partial/block-00040.jsonl",
+        "partial/block-00041.jsonl",
+        "partial/block-00042.jsonl",
+        "partial/block-00043.jsonl",
+        "partial/block-00044.jsonl",
+        "partial/block-00045.jsonl",
+        "partial/block-00046.jsonl",
+        "partial/block-00047.jsonl",
+        "partial/block-00048.jsonl"
+      ],
+      "output_file": "merge/pass-01-00003.jsonl",
+      "bytes": 1434238
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00049.jsonl",
+        "partial/block-00050.jsonl",
+        "partial/block-00051.jsonl",
+        "partial/block-00052.jsonl",
+        "partial/block-00053.jsonl",
+        "partial/block-00054.jsonl"
+      ],
+      "output_file": "merge/pass-01-00004.jsonl",
+      "bytes": 405205
+    },
+    {
+      "pass": 2,
+      "input_files": [
+        "merge/pass-01-00001.jsonl",
+        "merge/pass-01-00002.jsonl",
+        "merge/pass-01-00003.jsonl",
+        "merge/pass-01-00004.jsonl"
+      ],
+      "output_file": "merge/pass-02-00001.jsonl",
+      "bytes": 7865741
+    }
+  ]
+}

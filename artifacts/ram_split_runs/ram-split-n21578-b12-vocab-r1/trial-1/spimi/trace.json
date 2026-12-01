@@ -1,0 +1,14 @@
+{
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl",
+        "partial/block-00003.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 8146469
+    }
+  ]
+}

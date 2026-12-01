@@ -2,3 +2,7 @@
 ir_hw5/*.py text eol=lf
 resources/*.json text eol=lf
 scripts/*.py text eol=lf
+
+# Dataset and experiment manifests verify the exact file bytes.
+/data/reuters-21578/** -text
+/artifacts/** -text

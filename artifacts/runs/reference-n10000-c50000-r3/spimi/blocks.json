@@ -1,0 +1,132 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "documents": 806,
+    "pairs": 73033,
+    "postings": 50000,
+    "vocabulary": 10996,
+    "bytes": 343729,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 2,
+    "file": "partial/block-00002.jsonl",
+    "documents": 851,
+    "pairs": 72896,
+    "postings": 50000,
+    "vocabulary": 10666,
+    "bytes": 382137,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 3,
+    "file": "partial/block-00003.jsonl",
+    "documents": 836,
+    "pairs": 72112,
+    "postings": 50000,
+    "vocabulary": 10870,
+    "bytes": 399356,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 4,
+    "file": "partial/block-00004.jsonl",
+    "documents": 838,
+    "pairs": 72267,
+    "postings": 50000,
+    "vocabulary": 10895,
+    "bytes": 400255,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 5,
+    "file": "partial/block-00005.jsonl",
+    "documents": 768,
+    "pairs": 72947,
+    "postings": 50000,
+    "vocabulary": 10902,
+    "bytes": 399815,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 6,
+    "file": "partial/block-00006.jsonl",
+    "documents": 822,
+    "pairs": 72751,
+    "postings": 50000,
+    "vocabulary": 10771,
+    "bytes": 398945,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 7,
+    "file": "partial/block-00007.jsonl",
+    "documents": 729,
+    "pairs": 73323,
+    "postings": 50000,
+    "vocabulary": 10728,
+    "bytes": 398082,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 8,
+    "file": "partial/block-00008.jsonl",
+    "documents": 791,
+    "pairs": 72787,
+    "postings": 50000,
+    "vocabulary": 10866,
+    "bytes": 399539,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 9,
+    "file": "partial/block-00009.jsonl",
+    "documents": 864,
+    "pairs": 72508,
+    "postings": 50000,
+    "vocabulary": 10800,
+    "bytes": 397904,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 10,
+    "file": "partial/block-00010.jsonl",
+    "documents": 807,
+    "pairs": 72630,
+    "postings": 50000,
+    "vocabulary": 10882,
+    "bytes": 401020,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 11,
+    "file": "partial/block-00011.jsonl",
+    "documents": 744,
+    "pairs": 72330,
+    "postings": 50000,
+    "vocabulary": 10730,
+    "bytes": 398151,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 12,
+    "file": "partial/block-00012.jsonl",
+    "documents": 822,
+    "pairs": 73173,
+    "postings": 50000,
+    "vocabulary": 10684,
+    "bytes": 397003,
+    "reason": "posting_capacity"
+  },
+  {
+    "block": 13,
+    "file": "partial/block-00013.jsonl",
+    "documents": 334,
+    "pairs": 34624,
+    "postings": 23684,
+    "vocabulary": 6712,
+    "bytes": 211261,
+    "reason": "end_of_input"
+  }
+]

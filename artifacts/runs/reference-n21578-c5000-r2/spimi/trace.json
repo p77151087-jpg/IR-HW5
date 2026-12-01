@@ -1,0 +1,555 @@
+{
+  "algorithm": "spimi",
+  "raw_pairs": [],
+  "sorted_pairs": [],
+  "term_id_examples": [],
+  "postings_sample": [
+    {
+      "term": "0",
+      "postings": [
+        432,
+        1069,
+        1590,
+        1838,
+        2367,
+        2425,
+        2508,
+        2514,
+        2864,
+        3847,
+        4490,
+        5363,
+        5467,
+        5611,
+        5639,
+        5920,
+        6006,
+        6209,
+        6720,
+        7521,
+        7626,
+        9933,
+        9982,
+        9989,
+        10584,
+        11082,
+        11568,
+        12081,
+        13028,
+        13523
+      ],
+      "df": 77
+    },
+    {
+      "term": "0-7",
+      "postings": [
+        13439
+      ],
+      "df": 1
+    },
+    {
+      "term": "0-92",
+      "postings": [
+        5467
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.00",
+      "postings": [
+        14592
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.001",
+      "postings": [
+        13146
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.003",
+      "postings": [
+        6978,
+        7028
+      ],
+      "df": 2
+    },
+    {
+      "term": "0.00501",
+      "postings": [
+        14802
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.006910",
+      "postings": [
+        14802
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.006913",
+      "postings": [
+        14767,
+        14802
+      ],
+      "df": 2
+    },
+    {
+      "term": "0.006916",
+      "postings": [
+        11734
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.006920",
+      "postings": [
+        14802
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.007025",
+      "postings": [
+        17367
+      ],
+      "df": 1
+    }
+  ],
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl",
+        "partial/block-00003.jsonl",
+        "partial/block-00004.jsonl",
+        "partial/block-00005.jsonl",
+        "partial/block-00006.jsonl",
+        "partial/block-00007.jsonl",
+        "partial/block-00008.jsonl",
+        "partial/block-00009.jsonl",
+        "partial/block-00010.jsonl",
+        "partial/block-00011.jsonl",
+        "partial/block-00012.jsonl",
+        "partial/block-00013.jsonl",
+        "partial/block-00014.jsonl",
+        "partial/block-00015.jsonl",
+        "partial/block-00016.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 523879
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00017.jsonl",
+        "partial/block-00018.jsonl",
+        "partial/block-00019.jsonl",
+        "partial/block-00020.jsonl",
+        "partial/block-00021.jsonl",
+        "partial/block-00022.jsonl",
+        "partial/block-00023.jsonl",
+        "partial/block-00024.jsonl",
+        "partial/block-00025.jsonl",
+        "partial/block-00026.jsonl",
+        "partial/block-00027.jsonl",
+        "partial/block-00028.jsonl",
+        "partial/block-00029.jsonl",
+        "partial/block-00030.jsonl",
+        "partial/block-00031.jsonl",
+        "partial/block-00032.jsonl"
+      ],
+      "output_file": "merge/pass-01-00002.jsonl",
+      "bytes": 591047
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00033.jsonl",
+        "partial/block-00034.jsonl",
+        "partial/block-00035.jsonl",
+        "partial/block-00036.jsonl",
+        "partial/block-00037.jsonl",
+        "partial/block-00038.jsonl",
+        "partial/block-00039.jsonl",
+        "partial/block-00040.jsonl",
+        "partial/block-00041.jsonl",
+        "partial/block-00042.jsonl",
+        "partial/block-00043.jsonl",
+        "partial/block-00044.jsonl",
+        "partial/block-00045.jsonl",
+        "partial/block-00046.jsonl",
+        "partial/block-00047.jsonl",
+        "partial/block-00048.jsonl"
+      ],
+      "output_file": "merge/pass-01-00003.jsonl",
+      "bytes": 595637
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00049.jsonl",
+        "partial/block-00050.jsonl",
+        "partial/block-00051.jsonl",
+        "partial/block-00052.jsonl",
+        "partial/block-00053.jsonl",
+        "partial/block-00054.jsonl",
+        "partial/block-00055.jsonl",
+        "partial/block-00056.jsonl",
+        "partial/block-00057.jsonl",
+        "partial/block-00058.jsonl",
+        "partial/block-00059.jsonl",
+        "partial/block-00060.jsonl",
+        "partial/block-00061.jsonl",
+        "partial/block-00062.jsonl",
+        "partial/block-00063.jsonl",
+        "partial/block-00064.jsonl"
+      ],
+      "output_file": "merge/pass-01-00004.jsonl",
+      "bytes": 590984
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00065.jsonl",
+        "partial/block-00066.jsonl",
+        "partial/block-00067.jsonl",
+        "partial/block-00068.jsonl",
+        "partial/block-00069.jsonl",
+        "partial/block-00070.jsonl",
+        "partial/block-00071.jsonl",
+        "partial/block-00072.jsonl",
+        "partial/block-00073.jsonl",
+        "partial/block-00074.jsonl",
+        "partial/block-00075.jsonl",
+        "partial/block-00076.jsonl",
+        "partial/block-00077.jsonl",
+        "partial/block-00078.jsonl",
+        "partial/block-00079.jsonl",
+        "partial/block-00080.jsonl"
+      ],
+      "output_file": "merge/pass-01-00005.jsonl",
+      "bytes": 596304
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00081.jsonl",
+        "partial/block-00082.jsonl",
+        "partial/block-00083.jsonl",
+        "partial/block-00084.jsonl",
+        "partial/block-00085.jsonl",
+        "partial/block-00086.jsonl",
+        "partial/block-00087.jsonl",
+        "partial/block-00088.jsonl",
+        "partial/block-00089.jsonl",
+        "partial/block-00090.jsonl",
+        "partial/block-00091.jsonl",
+        "partial/block-00092.jsonl",
+        "partial/block-00093.jsonl",
+        "partial/block-00094.jsonl",
+        "partial/block-00095.jsonl",
+        "partial/block-00096.jsonl"
+      ],
+      "output_file": "merge/pass-01-00006.jsonl",
+      "bytes": 591859
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00097.jsonl",
+        "partial/block-00098.jsonl",
+        "partial/block-00099.jsonl",
+        "partial/block-00100.jsonl",
+        "partial/block-00101.jsonl",
+        "partial/block-00102.jsonl",
+        "partial/block-00103.jsonl",
+        "partial/block-00104.jsonl",
+        "partial/block-00105.jsonl",
+        "partial/block-00106.jsonl",
+        "partial/block-00107.jsonl",
+        "partial/block-00108.jsonl",
+        "partial/block-00109.jsonl",
+        "partial/block-00110.jsonl",
+        "partial/block-00111.jsonl",
+        "partial/block-00112.jsonl"
+      ],
+      "output_file": "merge/pass-01-00007.jsonl",
+      "bytes": 593157
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00113.jsonl",
+        "partial/block-00114.jsonl",
+        "partial/block-00115.jsonl",
+        "partial/block-00116.jsonl",
+        "partial/block-00117.jsonl",
+        "partial/block-00118.jsonl",
+        "partial/block-00119.jsonl",
+        "partial/block-00120.jsonl",
+        "partial/block-00121.jsonl",
+        "partial/block-00122.jsonl",
+        "partial/block-00123.jsonl",
+        "partial/block-00124.jsonl",
+        "partial/block-00125.jsonl",
+        "partial/block-00126.jsonl",
+        "partial/block-00127.jsonl",
+        "partial/block-00128.jsonl"
+      ],
+      "output_file": "merge/pass-01-00008.jsonl",
+      "bytes": 606891
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00129.jsonl",
+        "partial/block-00130.jsonl",
+        "partial/block-00131.jsonl",
+        "partial/block-00132.jsonl",
+        "partial/block-00133.jsonl",
+        "partial/block-00134.jsonl",
+        "partial/block-00135.jsonl",
+        "partial/block-00136.jsonl",
+        "partial/block-00137.jsonl",
+        "partial/block-00138.jsonl",
+        "partial/block-00139.jsonl",
+        "partial/block-00140.jsonl",
+        "partial/block-00141.jsonl",
+        "partial/block-00142.jsonl",
+        "partial/block-00143.jsonl",
+        "partial/block-00144.jsonl"
+      ],
+      "output_file": "merge/pass-01-00009.jsonl",
+      "bytes": 672599
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00145.jsonl",
+        "partial/block-00146.jsonl",
+        "partial/block-00147.jsonl",
+        "partial/block-00148.jsonl",
+        "partial/block-00149.jsonl",
+        "partial/block-00150.jsonl",
+        "partial/block-00151.jsonl",
+        "partial/block-00152.jsonl",
+        "partial/block-00153.jsonl",
+        "partial/block-00154.jsonl",
+        "partial/block-00155.jsonl",
+        "partial/block-00156.jsonl",
+        "partial/block-00157.jsonl",
+        "partial/block-00158.jsonl",
+        "partial/block-00159.jsonl",
+        "partial/block-00160.jsonl"
+      ],
+      "output_file": "merge/pass-01-00010.jsonl",
+      "bytes": 674431
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00161.jsonl",
+        "partial/block-00162.jsonl",
+        "partial/block-00163.jsonl",
+        "partial/block-00164.jsonl",
+        "partial/block-00165.jsonl",
+        "partial/block-00166.jsonl",
+        "partial/block-00167.jsonl",
+        "partial/block-00168.jsonl",
+        "partial/block-00169.jsonl",
+        "partial/block-00170.jsonl",
+        "partial/block-00171.jsonl",
+        "partial/block-00172.jsonl",
+        "partial/block-00173.jsonl",
+        "partial/block-00174.jsonl",
+        "partial/block-00175.jsonl",
+        "partial/block-00176.jsonl"
+      ],
+      "output_file": "merge/pass-01-00011.jsonl",
+      "bytes": 692924
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00177.jsonl",
+        "partial/block-00178.jsonl",
+        "partial/block-00179.jsonl",
+        "partial/block-00180.jsonl",
+        "partial/block-00181.jsonl",
+        "partial/block-00182.jsonl",
+        "partial/block-00183.jsonl",
+        "partial/block-00184.jsonl",
+        "partial/block-00185.jsonl",
+        "partial/block-00186.jsonl",
+        "partial/block-00187.jsonl",
+        "partial/block-00188.jsonl",
+        "partial/block-00189.jsonl",
+        "partial/block-00190.jsonl",
+        "partial/block-00191.jsonl",
+        "partial/block-00192.jsonl"
+      ],
+      "output_file": "merge/pass-01-00012.jsonl",
+      "bytes": 695208
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00193.jsonl",
+        "partial/block-00194.jsonl",
+        "partial/block-00195.jsonl",
+        "partial/block-00196.jsonl",
+        "partial/block-00197.jsonl",
+        "partial/block-00198.jsonl",
+        "partial/block-00199.jsonl",
+        "partial/block-00200.jsonl",
+        "partial/block-00201.jsonl",
+        "partial/block-00202.jsonl",
+        "partial/block-00203.jsonl",
+        "partial/block-00204.jsonl",
+        "partial/block-00205.jsonl",
+        "partial/block-00206.jsonl",
+        "partial/block-00207.jsonl",
+        "partial/block-00208.jsonl"
+      ],
+      "output_file": "merge/pass-01-00013.jsonl",
+      "bytes": 679130
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00209.jsonl",
+        "partial/block-00210.jsonl",
+        "partial/block-00211.jsonl",
+        "partial/block-00212.jsonl",
+        "partial/block-00213.jsonl",
+        "partial/block-00214.jsonl",
+        "partial/block-00215.jsonl",
+        "partial/block-00216.jsonl",
+        "partial/block-00217.jsonl",
+        "partial/block-00218.jsonl",
+        "partial/block-00219.jsonl",
+        "partial/block-00220.jsonl",
+        "partial/block-00221.jsonl",
+        "partial/block-00222.jsonl",
+        "partial/block-00223.jsonl",
+        "partial/block-00224.jsonl"
+      ],
+      "output_file": "merge/pass-01-00014.jsonl",
+      "bytes": 673225
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00225.jsonl",
+        "partial/block-00226.jsonl",
+        "partial/block-00227.jsonl",
+        "partial/block-00228.jsonl",
+        "partial/block-00229.jsonl",
+        "partial/block-00230.jsonl",
+        "partial/block-00231.jsonl",
+        "partial/block-00232.jsonl",
+        "partial/block-00233.jsonl",
+        "partial/block-00234.jsonl",
+        "partial/block-00235.jsonl",
+        "partial/block-00236.jsonl",
+        "partial/block-00237.jsonl",
+        "partial/block-00238.jsonl",
+        "partial/block-00239.jsonl",
+        "partial/block-00240.jsonl"
+      ],
+      "output_file": "merge/pass-01-00015.jsonl",
+      "bytes": 673377
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00241.jsonl",
+        "partial/block-00242.jsonl",
+        "partial/block-00243.jsonl",
+        "partial/block-00244.jsonl",
+        "partial/block-00245.jsonl",
+        "partial/block-00246.jsonl",
+        "partial/block-00247.jsonl",
+        "partial/block-00248.jsonl",
+        "partial/block-00249.jsonl",
+        "partial/block-00250.jsonl",
+        "partial/block-00251.jsonl",
+        "partial/block-00252.jsonl",
+        "partial/block-00253.jsonl",
+        "partial/block-00254.jsonl",
+        "partial/block-00255.jsonl",
+        "partial/block-00256.jsonl"
+      ],
+      "output_file": "merge/pass-01-00016.jsonl",
+      "bytes": 681658
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00257.jsonl",
+        "partial/block-00258.jsonl",
+        "partial/block-00259.jsonl",
+        "partial/block-00260.jsonl",
+        "partial/block-00261.jsonl",
+        "partial/block-00262.jsonl",
+        "partial/block-00263.jsonl",
+        "partial/block-00264.jsonl"
+      ],
+      "output_file": "merge/pass-01-00017.jsonl",
+      "bytes": 371900
+    },
+    {
+      "pass": 2,
+      "input_files": [
+        "merge/pass-01-00001.jsonl",
+        "merge/pass-01-00002.jsonl",
+        "merge/pass-01-00003.jsonl",
+        "merge/pass-01-00004.jsonl",
+        "merge/pass-01-00005.jsonl",
+        "merge/pass-01-00006.jsonl",
+        "merge/pass-01-00007.jsonl",
+        "merge/pass-01-00008.jsonl",
+        "merge/pass-01-00009.jsonl",
+        "merge/pass-01-00010.jsonl",
+        "merge/pass-01-00011.jsonl",
+        "merge/pass-01-00012.jsonl",
+        "merge/pass-01-00013.jsonl",
+        "merge/pass-01-00014.jsonl",
+        "merge/pass-01-00015.jsonl",
+        "merge/pass-01-00016.jsonl"
+      ],
+      "output_file": "merge/pass-02-00001.jsonl",
+      "bytes": 7889791
+    },
+    {
+      "pass": 2,
+      "input_files": [
+        "merge/pass-01-00017.jsonl"
+      ],
+      "output_file": "merge/pass-02-00002.jsonl",
+      "bytes": 371900
+    },
+    {
+      "pass": 3,
+      "input_files": [
+        "merge/pass-02-00001.jsonl",
+        "merge/pass-02-00002.jsonl"
+      ],
+      "output_file": "merge/pass-03-00001.jsonl",
+      "bytes": 8146469
+    }
+  ],
+  "notes": [
+    "Capacity is an entry budget, not an RSS byte limit.",
+    "A large document can span multiple partial indexes; merge removes repeated docIDs.",
+    "BSBI retains a global term-to-ID map; SPIMI uses terms directly.",
+    "Merging retains one posting list per input and the current merged term list.",
+    "Tokenization materializes one document's tokens; document-ID validation retains a set of IDs."
+  ]
+}

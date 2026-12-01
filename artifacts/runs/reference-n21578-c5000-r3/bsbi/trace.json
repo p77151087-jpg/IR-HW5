@@ -1,0 +1,1281 @@
+{
+  "algorithm": "bsbi",
+  "raw_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      15,
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      19,
+      1
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      21,
+      1
+    ]
+  ],
+  "sorted_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      23
+    ],
+    [
+      4,
+      28
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      16
+    ]
+  ],
+  "term_id_examples": [
+    {
+      "term_id": 0,
+      "term": "bahia"
+    },
+    {
+      "term_id": 1,
+      "term": "cocoa"
+    },
+    {
+      "term_id": 2,
+      "term": "review"
+    },
+    {
+      "term_id": 3,
+      "term": "showers"
+    },
+    {
+      "term_id": 4,
+      "term": "continued"
+    },
+    {
+      "term_id": 5,
+      "term": "throughout"
+    },
+    {
+      "term_id": 6,
+      "term": "week"
+    },
+    {
+      "term_id": 7,
+      "term": "zone"
+    },
+    {
+      "term_id": 8,
+      "term": "alleviating"
+    },
+    {
+      "term_id": 9,
+      "term": "drought"
+    },
+    {
+      "term_id": 10,
+      "term": "since"
+    },
+    {
+      "term_id": 11,
+      "term": "early"
+    },
+    {
+      "term_id": 12,
+      "term": "january"
+    },
+    {
+      "term_id": 13,
+      "term": "improving"
+    },
+    {
+      "term_id": 14,
+      "term": "prospects"
+    },
+    {
+      "term_id": 15,
+      "term": "coming"
+    },
+    {
+      "term_id": 16,
+      "term": "temporao"
+    },
+    {
+      "term_id": 17,
+      "term": "although"
+    },
+    {
+      "term_id": 18,
+      "term": "normal"
+    },
+    {
+      "term_id": 19,
+      "term": "humidity"
+    },
+    {
+      "term_id": 20,
+      "term": "levels"
+    },
+    {
+      "term_id": 21,
+      "term": "not"
+    },
+    {
+      "term_id": 22,
+      "term": "restored"
+    },
+    {
+      "term_id": 23,
+      "term": "comissaria"
+    }
+  ],
+  "postings_sample": [
+    {
+      "term": "bahia",
+      "postings": [
+        1,
+        11459,
+        11911,
+        13462,
+        13942,
+        14343,
+        14372,
+        14419,
+        14468,
+        14511,
+        14651,
+        14701,
+        15580,
+        16071,
+        17568
+      ],
+      "df": 15
+    },
+    {
+      "term": "cocoa",
+      "postings": [
+        1,
+        275,
+        1889,
+        2521,
+        3190,
+        3225,
+        3310,
+        4147,
+        4470,
+        4564,
+        5168,
+        5192,
+        5258,
+        5382,
+        5491,
+        5598,
+        5880,
+        6128,
+        6407,
+        6414,
+        6493,
+        7071,
+        7186,
+        7311,
+        7367,
+        8326,
+        8437,
+        8850,
+        8961,
+        8978
+      ],
+      "df": 129
+    },
+    {
+      "term": "review",
+      "postings": [
+        1,
+        180,
+        205,
+        236,
+        238,
+        247,
+        248,
+        295,
+        311,
+        342,
+        393,
+        409,
+        419,
+        436,
+        496,
+        570,
+        645,
+        672,
+        682,
+        712,
+        785,
+        819,
+        843,
+        862,
+        874,
+        876,
+        1148,
+        1210,
+        1231,
+        1336
+      ],
+      "df": 373
+    },
+    {
+      "term": "showers",
+      "postings": [
+        1,
+        6114,
+        6118,
+        6142,
+        6153,
+        8705,
+        10388,
+        11536,
+        13555,
+        13618,
+        15043,
+        16975,
+        17241,
+        19262
+      ],
+      "df": 14
+    },
+    {
+      "term": "continued",
+      "postings": [
+        1,
+        23,
+        28,
+        178,
+        227,
+        249,
+        252,
+        273,
+        345,
+        350,
+        358,
+        359,
+        360,
+        402,
+        562,
+        685,
+        710,
+        856,
+        891,
+        898,
+        915,
+        916,
+        921,
+        922,
+        998,
+        1002,
+        1133,
+        1152,
+        1190,
+        1193
+      ],
+      "df": 498
+    },
+    {
+      "term": "throughout",
+      "postings": [
+        1,
+        295,
+        408,
+        1468,
+        1513,
+        1582,
+        2269,
+        2605,
+        2749,
+        2995,
+        3150,
+        3421,
+        3442,
+        3446,
+        3451,
+        3571,
+        3798,
+        4158,
+        4180,
+        4771,
+        4941,
+        4953,
+        4978,
+        5139,
+        5155,
+        5168,
+        5172,
+        5192,
+        5203,
+        5322
+      ],
+      "df": 131
+    },
+    {
+      "term": "week",
+      "postings": [
+        1,
+        4,
+        16,
+        28,
+        30,
+        44,
+        46,
+        58,
+        59,
+        60,
+        69,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        92,
+        94,
+        99,
+        101,
+        102,
+        103,
+        104,
+        109,
+        111,
+        124,
+        133,
+        137,
+        178
+      ],
+      "df": 1689
+    },
+    {
+      "term": "zone",
+      "postings": [
+        1,
+        273,
+        626,
+        630,
+        1323,
+        1990,
+        2264,
+        2411,
+        2522,
+        3442,
+        4246,
+        4442,
+        5057,
+        5143,
+        5167,
+        5244,
+        5268,
+        5273,
+        5526,
+        5564,
+        5784,
+        5812,
+        5863,
+        6411,
+        6426,
+        6660,
+        7067,
+        7629,
+        7645,
+        7823
+      ],
+      "df": 55
+    },
+    {
+      "term": "alleviating",
+      "postings": [
+        1,
+        9144,
+        17261,
+        17953
+      ],
+      "df": 4
+    },
+    {
+      "term": "drought",
+      "postings": [
+        1,
+        232,
+        249,
+        842,
+        875,
+        1212,
+        1312,
+        1842,
+        1901,
+        1915,
+        2115,
+        2389,
+        3445,
+        3615,
+        4117,
+        4470,
+        5800,
+        5826,
+        6618,
+        6804,
+        7104,
+        7545,
+        7917,
+        8061,
+        8257,
+        8603,
+        8613,
+        8638,
+        9058,
+        9144
+      ],
+      "df": 64
+    },
+    {
+      "term": "since",
+      "postings": [
+        1,
+        28,
+        29,
+        43,
+        47,
+        110,
+        122,
+        131,
+        144,
+        159,
+        178,
+        203,
+        209,
+        213,
+        218,
+        227,
+        230,
+        234,
+        235,
+        237,
+        240,
+        246,
+        252,
+        256,
+        257,
+        270,
+        302,
+        303,
+        308,
+        309
+      ],
+      "df": 1369
+    },
+    {
+      "term": "early",
+      "postings": [
+        1,
+        12,
+        18,
+        49,
+        54,
+        79,
+        175,
+        190,
+        192,
+        219,
+        237,
+        246,
+        247,
+        276,
+        290,
+        300,
+        303,
+        320,
+        339,
+        411,
+        422,
+        500,
+        515,
+        564,
+        590,
+        639,
+        644,
+        674,
+        714,
+        717
+      ],
+      "df": 924
+    }
+  ],
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl",
+        "partial/block-00003.jsonl",
+        "partial/block-00004.jsonl",
+        "partial/block-00005.jsonl",
+        "partial/block-00006.jsonl",
+        "partial/block-00007.jsonl",
+        "partial/block-00008.jsonl",
+        "partial/block-00009.jsonl",
+        "partial/block-00010.jsonl",
+        "partial/block-00011.jsonl",
+        "partial/block-00012.jsonl",
+        "partial/block-00013.jsonl",
+        "partial/block-00014.jsonl",
+        "partial/block-00015.jsonl",
+        "partial/block-00016.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 318069
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00017.jsonl",
+        "partial/block-00018.jsonl",
+        "partial/block-00019.jsonl",
+        "partial/block-00020.jsonl",
+        "partial/block-00021.jsonl",
+        "partial/block-00022.jsonl",
+        "partial/block-00023.jsonl",
+        "partial/block-00024.jsonl",
+        "partial/block-00025.jsonl",
+        "partial/block-00026.jsonl",
+        "partial/block-00027.jsonl",
+        "partial/block-00028.jsonl",
+        "partial/block-00029.jsonl",
+        "partial/block-00030.jsonl",
+        "partial/block-00031.jsonl",
+        "partial/block-00032.jsonl"
+      ],
+      "output_file": "merge/pass-01-00002.jsonl",
+      "bytes": 372228
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00033.jsonl",
+        "partial/block-00034.jsonl",
+        "partial/block-00035.jsonl",
+        "partial/block-00036.jsonl",
+        "partial/block-00037.jsonl",
+        "partial/block-00038.jsonl",
+        "partial/block-00039.jsonl",
+        "partial/block-00040.jsonl",
+        "partial/block-00041.jsonl",
+        "partial/block-00042.jsonl",
+        "partial/block-00043.jsonl",
+        "partial/block-00044.jsonl",
+        "partial/block-00045.jsonl",
+        "partial/block-00046.jsonl",
+        "partial/block-00047.jsonl",
+        "partial/block-00048.jsonl"
+      ],
+      "output_file": "merge/pass-01-00003.jsonl",
+      "bytes": 385389
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00049.jsonl",
+        "partial/block-00050.jsonl",
+        "partial/block-00051.jsonl",
+        "partial/block-00052.jsonl",
+        "partial/block-00053.jsonl",
+        "partial/block-00054.jsonl",
+        "partial/block-00055.jsonl",
+        "partial/block-00056.jsonl",
+        "partial/block-00057.jsonl",
+        "partial/block-00058.jsonl",
+        "partial/block-00059.jsonl",
+        "partial/block-00060.jsonl",
+        "partial/block-00061.jsonl",
+        "partial/block-00062.jsonl",
+        "partial/block-00063.jsonl",
+        "partial/block-00064.jsonl"
+      ],
+      "output_file": "merge/pass-01-00004.jsonl",
+      "bytes": 385071
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00065.jsonl",
+        "partial/block-00066.jsonl",
+        "partial/block-00067.jsonl",
+        "partial/block-00068.jsonl",
+        "partial/block-00069.jsonl",
+        "partial/block-00070.jsonl",
+        "partial/block-00071.jsonl",
+        "partial/block-00072.jsonl",
+        "partial/block-00073.jsonl",
+        "partial/block-00074.jsonl",
+        "partial/block-00075.jsonl",
+        "partial/block-00076.jsonl",
+        "partial/block-00077.jsonl",
+        "partial/block-00078.jsonl",
+        "partial/block-00079.jsonl",
+        "partial/block-00080.jsonl"
+      ],
+      "output_file": "merge/pass-01-00005.jsonl",
+      "bytes": 383550
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00081.jsonl",
+        "partial/block-00082.jsonl",
+        "partial/block-00083.jsonl",
+        "partial/block-00084.jsonl",
+        "partial/block-00085.jsonl",
+        "partial/block-00086.jsonl",
+        "partial/block-00087.jsonl",
+        "partial/block-00088.jsonl",
+        "partial/block-00089.jsonl",
+        "partial/block-00090.jsonl",
+        "partial/block-00091.jsonl",
+        "partial/block-00092.jsonl",
+        "partial/block-00093.jsonl",
+        "partial/block-00094.jsonl",
+        "partial/block-00095.jsonl",
+        "partial/block-00096.jsonl"
+      ],
+      "output_file": "merge/pass-01-00006.jsonl",
+      "bytes": 375318
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00097.jsonl",
+        "partial/block-00098.jsonl",
+        "partial/block-00099.jsonl",
+        "partial/block-00100.jsonl",
+        "partial/block-00101.jsonl",
+        "partial/block-00102.jsonl",
+        "partial/block-00103.jsonl",
+        "partial/block-00104.jsonl",
+        "partial/block-00105.jsonl",
+        "partial/block-00106.jsonl",
+        "partial/block-00107.jsonl",
+        "partial/block-00108.jsonl",
+        "partial/block-00109.jsonl",
+        "partial/block-00110.jsonl",
+        "partial/block-00111.jsonl",
+        "partial/block-00112.jsonl"
+      ],
+      "output_file": "merge/pass-01-00007.jsonl",
+      "bytes": 383436
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00113.jsonl",
+        "partial/block-00114.jsonl",
+        "partial/block-00115.jsonl",
+        "partial/block-00116.jsonl",
+        "partial/block-00117.jsonl",
+        "partial/block-00118.jsonl",
+        "partial/block-00119.jsonl",
+        "partial/block-00120.jsonl",
+        "partial/block-00121.jsonl",
+        "partial/block-00122.jsonl",
+        "partial/block-00123.jsonl",
+        "partial/block-00124.jsonl",
+        "partial/block-00125.jsonl",
+        "partial/block-00126.jsonl",
+        "partial/block-00127.jsonl",
+        "partial/block-00128.jsonl"
+      ],
+      "output_file": "merge/pass-01-00008.jsonl",
+      "bytes": 381760
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00129.jsonl",
+        "partial/block-00130.jsonl",
+        "partial/block-00131.jsonl",
+        "partial/block-00132.jsonl",
+        "partial/block-00133.jsonl",
+        "partial/block-00134.jsonl",
+        "partial/block-00135.jsonl",
+        "partial/block-00136.jsonl",
+        "partial/block-00137.jsonl",
+        "partial/block-00138.jsonl",
+        "partial/block-00139.jsonl",
+        "partial/block-00140.jsonl",
+        "partial/block-00141.jsonl",
+        "partial/block-00142.jsonl",
+        "partial/block-00143.jsonl",
+        "partial/block-00144.jsonl"
+      ],
+      "output_file": "merge/pass-01-00009.jsonl",
+      "bytes": 384753
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00145.jsonl",
+        "partial/block-00146.jsonl",
+        "partial/block-00147.jsonl",
+        "partial/block-00148.jsonl",
+        "partial/block-00149.jsonl",
+        "partial/block-00150.jsonl",
+        "partial/block-00151.jsonl",
+        "partial/block-00152.jsonl",
+        "partial/block-00153.jsonl",
+        "partial/block-00154.jsonl",
+        "partial/block-00155.jsonl",
+        "partial/block-00156.jsonl",
+        "partial/block-00157.jsonl",
+        "partial/block-00158.jsonl",
+        "partial/block-00159.jsonl",
+        "partial/block-00160.jsonl"
+      ],
+      "output_file": "merge/pass-01-00010.jsonl",
+      "bytes": 383166
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00161.jsonl",
+        "partial/block-00162.jsonl",
+        "partial/block-00163.jsonl",
+        "partial/block-00164.jsonl",
+        "partial/block-00165.jsonl",
+        "partial/block-00166.jsonl",
+        "partial/block-00167.jsonl",
+        "partial/block-00168.jsonl",
+        "partial/block-00169.jsonl",
+        "partial/block-00170.jsonl",
+        "partial/block-00171.jsonl",
+        "partial/block-00172.jsonl",
+        "partial/block-00173.jsonl",
+        "partial/block-00174.jsonl",
+        "partial/block-00175.jsonl",
+        "partial/block-00176.jsonl"
+      ],
+      "output_file": "merge/pass-01-00011.jsonl",
+      "bytes": 380576
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00177.jsonl",
+        "partial/block-00178.jsonl",
+        "partial/block-00179.jsonl",
+        "partial/block-00180.jsonl",
+        "partial/block-00181.jsonl",
+        "partial/block-00182.jsonl",
+        "partial/block-00183.jsonl",
+        "partial/block-00184.jsonl",
+        "partial/block-00185.jsonl",
+        "partial/block-00186.jsonl",
+        "partial/block-00187.jsonl",
+        "partial/block-00188.jsonl",
+        "partial/block-00189.jsonl",
+        "partial/block-00190.jsonl",
+        "partial/block-00191.jsonl",
+        "partial/block-00192.jsonl"
+      ],
+      "output_file": "merge/pass-01-00012.jsonl",
+      "bytes": 413383
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00193.jsonl",
+        "partial/block-00194.jsonl",
+        "partial/block-00195.jsonl",
+        "partial/block-00196.jsonl",
+        "partial/block-00197.jsonl",
+        "partial/block-00198.jsonl",
+        "partial/block-00199.jsonl",
+        "partial/block-00200.jsonl",
+        "partial/block-00201.jsonl",
+        "partial/block-00202.jsonl",
+        "partial/block-00203.jsonl",
+        "partial/block-00204.jsonl",
+        "partial/block-00205.jsonl",
+        "partial/block-00206.jsonl",
+        "partial/block-00207.jsonl",
+        "partial/block-00208.jsonl"
+      ],
+      "output_file": "merge/pass-01-00013.jsonl",
+      "bytes": 439920
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00209.jsonl",
+        "partial/block-00210.jsonl",
+        "partial/block-00211.jsonl",
+        "partial/block-00212.jsonl",
+        "partial/block-00213.jsonl",
+        "partial/block-00214.jsonl",
+        "partial/block-00215.jsonl",
+        "partial/block-00216.jsonl",
+        "partial/block-00217.jsonl",
+        "partial/block-00218.jsonl",
+        "partial/block-00219.jsonl",
+        "partial/block-00220.jsonl",
+        "partial/block-00221.jsonl",
+        "partial/block-00222.jsonl",
+        "partial/block-00223.jsonl",
+        "partial/block-00224.jsonl"
+      ],
+      "output_file": "merge/pass-01-00014.jsonl",
+      "bytes": 439606
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00225.jsonl",
+        "partial/block-00226.jsonl",
+        "partial/block-00227.jsonl",
+        "partial/block-00228.jsonl",
+        "partial/block-00229.jsonl",
+        "partial/block-00230.jsonl",
+        "partial/block-00231.jsonl",
+        "partial/block-00232.jsonl",
+        "partial/block-00233.jsonl",
+        "partial/block-00234.jsonl",
+        "partial/block-00235.jsonl",
+        "partial/block-00236.jsonl",
+        "partial/block-00237.jsonl",
+        "partial/block-00238.jsonl",
+        "partial/block-00239.jsonl",
+        "partial/block-00240.jsonl"
+      ],
+      "output_file": "merge/pass-01-00015.jsonl",
+      "bytes": 438291
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00241.jsonl",
+        "partial/block-00242.jsonl",
+        "partial/block-00243.jsonl",
+        "partial/block-00244.jsonl",
+        "partial/block-00245.jsonl",
+        "partial/block-00246.jsonl",
+        "partial/block-00247.jsonl",
+        "partial/block-00248.jsonl",
+        "partial/block-00249.jsonl",
+        "partial/block-00250.jsonl",
+        "partial/block-00251.jsonl",
+        "partial/block-00252.jsonl",
+        "partial/block-00253.jsonl",
+        "partial/block-00254.jsonl",
+        "partial/block-00255.jsonl",
+        "partial/block-00256.jsonl"
+      ],
+      "output_file": "merge/pass-01-00016.jsonl",
+      "bytes": 466115
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00257.jsonl",
+        "partial/block-00258.jsonl",
+        "partial/block-00259.jsonl",
+        "partial/block-00260.jsonl",
+        "partial/block-00261.jsonl",
+        "partial/block-00262.jsonl",
+        "partial/block-00263.jsonl",
+        "partial/block-00264.jsonl",
+        "partial/block-00265.jsonl",
+        "partial/block-00266.jsonl",
+        "partial/block-00267.jsonl",
+        "partial/block-00268.jsonl",
+        "partial/block-00269.jsonl",
+        "partial/block-00270.jsonl",
+        "partial/block-00271.jsonl",
+        "partial/block-00272.jsonl"
+      ],
+      "output_file": "merge/pass-01-00017.jsonl",
+      "bytes": 463633
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00273.jsonl",
+        "partial/block-00274.jsonl",
+        "partial/block-00275.jsonl",
+        "partial/block-00276.jsonl",
+        "partial/block-00277.jsonl",
+        "partial/block-00278.jsonl",
+        "partial/block-00279.jsonl",
+        "partial/block-00280.jsonl",
+        "partial/block-00281.jsonl",
+        "partial/block-00282.jsonl",
+        "partial/block-00283.jsonl",
+        "partial/block-00284.jsonl",
+        "partial/block-00285.jsonl",
+        "partial/block-00286.jsonl",
+        "partial/block-00287.jsonl",
+        "partial/block-00288.jsonl"
+      ],
+      "output_file": "merge/pass-01-00018.jsonl",
+      "bytes": 429952
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00289.jsonl",
+        "partial/block-00290.jsonl",
+        "partial/block-00291.jsonl",
+        "partial/block-00292.jsonl",
+        "partial/block-00293.jsonl",
+        "partial/block-00294.jsonl",
+        "partial/block-00295.jsonl",
+        "partial/block-00296.jsonl",
+        "partial/block-00297.jsonl",
+        "partial/block-00298.jsonl",
+        "partial/block-00299.jsonl",
+        "partial/block-00300.jsonl",
+        "partial/block-00301.jsonl",
+        "partial/block-00302.jsonl",
+        "partial/block-00303.jsonl",
+        "partial/block-00304.jsonl"
+      ],
+      "output_file": "merge/pass-01-00019.jsonl",
+      "bytes": 436620
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00305.jsonl",
+        "partial/block-00306.jsonl",
+        "partial/block-00307.jsonl",
+        "partial/block-00308.jsonl",
+        "partial/block-00309.jsonl",
+        "partial/block-00310.jsonl",
+        "partial/block-00311.jsonl",
+        "partial/block-00312.jsonl",
+        "partial/block-00313.jsonl",
+        "partial/block-00314.jsonl",
+        "partial/block-00315.jsonl",
+        "partial/block-00316.jsonl",
+        "partial/block-00317.jsonl",
+        "partial/block-00318.jsonl",
+        "partial/block-00319.jsonl",
+        "partial/block-00320.jsonl"
+      ],
+      "output_file": "merge/pass-01-00020.jsonl",
+      "bytes": 428057
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00321.jsonl",
+        "partial/block-00322.jsonl",
+        "partial/block-00323.jsonl",
+        "partial/block-00324.jsonl",
+        "partial/block-00325.jsonl",
+        "partial/block-00326.jsonl",
+        "partial/block-00327.jsonl",
+        "partial/block-00328.jsonl",
+        "partial/block-00329.jsonl",
+        "partial/block-00330.jsonl",
+        "partial/block-00331.jsonl",
+        "partial/block-00332.jsonl",
+        "partial/block-00333.jsonl",
+        "partial/block-00334.jsonl",
+        "partial/block-00335.jsonl",
+        "partial/block-00336.jsonl"
+      ],
+      "output_file": "merge/pass-01-00021.jsonl",
+      "bytes": 443788
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00337.jsonl",
+        "partial/block-00338.jsonl",
+        "partial/block-00339.jsonl",
+        "partial/block-00340.jsonl",
+        "partial/block-00341.jsonl",
+        "partial/block-00342.jsonl",
+        "partial/block-00343.jsonl",
+        "partial/block-00344.jsonl",
+        "partial/block-00345.jsonl",
+        "partial/block-00346.jsonl",
+        "partial/block-00347.jsonl",
+        "partial/block-00348.jsonl",
+        "partial/block-00349.jsonl",
+        "partial/block-00350.jsonl",
+        "partial/block-00351.jsonl",
+        "partial/block-00352.jsonl"
+      ],
+      "output_file": "merge/pass-01-00022.jsonl",
+      "bytes": 447561
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00353.jsonl",
+        "partial/block-00354.jsonl",
+        "partial/block-00355.jsonl",
+        "partial/block-00356.jsonl",
+        "partial/block-00357.jsonl",
+        "partial/block-00358.jsonl",
+        "partial/block-00359.jsonl",
+        "partial/block-00360.jsonl",
+        "partial/block-00361.jsonl",
+        "partial/block-00362.jsonl",
+        "partial/block-00363.jsonl",
+        "partial/block-00364.jsonl",
+        "partial/block-00365.jsonl",
+        "partial/block-00366.jsonl",
+        "partial/block-00367.jsonl",
+        "partial/block-00368.jsonl"
+      ],
+      "output_file": "merge/pass-01-00023.jsonl",
+      "bytes": 445440
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00369.jsonl",
+        "partial/block-00370.jsonl",
+        "partial/block-00371.jsonl",
+        "partial/block-00372.jsonl",
+        "partial/block-00373.jsonl",
+        "partial/block-00374.jsonl",
+        "partial/block-00375.jsonl",
+        "partial/block-00376.jsonl",
+        "partial/block-00377.jsonl",
+        "partial/block-00378.jsonl",
+        "partial/block-00379.jsonl",
+        "partial/block-00380.jsonl",
+        "partial/block-00381.jsonl",
+        "partial/block-00382.jsonl",
+        "partial/block-00383.jsonl"
+      ],
+      "output_file": "merge/pass-01-00024.jsonl",
+      "bytes": 403618
+    },
+    {
+      "pass": 2,
+      "input_files": [
+        "merge/pass-01-00001.jsonl",
+        "merge/pass-01-00002.jsonl",
+        "merge/pass-01-00003.jsonl",
+        "merge/pass-01-00004.jsonl",
+        "merge/pass-01-00005.jsonl",
+        "merge/pass-01-00006.jsonl",
+        "merge/pass-01-00007.jsonl",
+        "merge/pass-01-00008.jsonl",
+        "merge/pass-01-00009.jsonl",
+        "merge/pass-01-00010.jsonl",
+        "merge/pass-01-00011.jsonl",
+        "merge/pass-01-00012.jsonl",
+        "merge/pass-01-00013.jsonl",
+        "merge/pass-01-00014.jsonl",
+        "merge/pass-01-00015.jsonl",
+        "merge/pass-01-00016.jsonl"
+      ],
+      "output_file": "merge/pass-02-00001.jsonl",
+      "bytes": 5111871
+    },
+    {
+      "pass": 2,
+      "input_files": [
+        "merge/pass-01-00017.jsonl",
+        "merge/pass-01-00018.jsonl",
+        "merge/pass-01-00019.jsonl",
+        "merge/pass-01-00020.jsonl",
+        "merge/pass-01-00021.jsonl",
+        "merge/pass-01-00022.jsonl",
+        "merge/pass-01-00023.jsonl",
+        "merge/pass-01-00024.jsonl"
+      ],
+      "output_file": "merge/pass-02-00002.jsonl",
+      "bytes": 2988090
+    },
+    {
+      "pass": 3,
+      "input_files": [
+        "merge/pass-02-00001.jsonl",
+        "merge/pass-02-00002.jsonl"
+      ],
+      "output_file": "merge/pass-03-00001.jsonl",
+      "bytes": 7865741
+    }
+  ],
+  "notes": [
+    "Capacity is an entry budget, not an RSS byte limit.",
+    "A large document can span multiple partial indexes; merge removes repeated docIDs.",
+    "BSBI retains a global term-to-ID map; SPIMI uses terms directly.",
+    "Merging retains one posting list per input and the current merged term list.",
+    "Tokenization materializes one document's tokens; document-ID validation retains a set of IDs."
+  ]
+}

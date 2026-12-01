@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "algorithm": "basic",
+  "documents": 21578,
+  "tokens": 1911747,
+  "vocabulary": 66599,
+  "postings": 1317470,
+  "blocks": 1,
+  "intermediate_files": 0,
+  "intermediate_bytes": 0,
+  "index_bytes": 8146469,
+  "dictionary_bytes": 3929943,
+  "final_index_bytes": 12076412,
+  "build_seconds": 3.0073803999985103,
+  "config": {
+    "block_docs": 1000,
+    "capacity": 50000,
+    "merge_fan_in": 16
+  },
+  "merge_passes": 0,
+  "capacity_unit": "unbounded basic baseline",
+  "memory_limit_note": "Entry budget only; global maps, one-document tokenization and per-term merge buffers remain outside it.",
+  "output_order": "lexicographic term order"
+}

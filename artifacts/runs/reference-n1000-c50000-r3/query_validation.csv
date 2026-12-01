@@ -1,0 +1,16 @@
+﻿query,mode,basic,bsbi,spimi,consistent
+crude,SINGLE,22,22,22,True
+crude oil,AND,18,18,18,True
+crude oil,OR,81,81,81,True
+wheat,SINGLE,19,19,19,True
+wheat grain,AND,9,9,9,True
+wheat grain,OR,26,26,26,True
+trade,SINGLE,62,62,62,True
+trade deficit,AND,12,12,12,True
+trade deficit,OR,74,74,74,True
+company,SINGLE,229,229,229,True
+company acquisition,AND,21,21,21,True
+company acquisition,OR,245,245,245,True
+net,SINGLE,159,159,159,True
+net income,AND,14,14,14,True
+net income,OR,191,191,191,True

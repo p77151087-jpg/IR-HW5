@@ -1,0 +1,231 @@
+{
+  "all_equal": true,
+  "semantic_sha256": {
+    "basic": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81",
+    "bsbi": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81",
+    "spimi": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81"
+  },
+  "query_cases": [
+    {
+      "query_id": "Q01",
+      "query": "crude",
+      "mode": "SINGLE",
+      "terms": [
+        "crude"
+      ],
+      "counts": {
+        "basic": 432,
+        "bsbi": 432,
+        "spimi": 432
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q01",
+      "query": "crude oil",
+      "mode": "AND",
+      "terms": [
+        "crude",
+        "oil"
+      ],
+      "counts": {
+        "basic": 379,
+        "bsbi": 379,
+        "spimi": 379
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q01",
+      "query": "crude oil",
+      "mode": "OR",
+      "terms": [
+        "crude",
+        "oil"
+      ],
+      "counts": {
+        "basic": 1528,
+        "bsbi": 1528,
+        "spimi": 1528
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q02",
+      "query": "wheat",
+      "mode": "SINGLE",
+      "terms": [
+        "wheat"
+      ],
+      "counts": {
+        "basic": 469,
+        "bsbi": 469,
+        "spimi": 469
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q02",
+      "query": "wheat grain",
+      "mode": "AND",
+      "terms": [
+        "wheat",
+        "grain"
+      ],
+      "counts": {
+        "basic": 173,
+        "bsbi": 173,
+        "spimi": 173
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q02",
+      "query": "wheat grain",
+      "mode": "OR",
+      "terms": [
+        "wheat",
+        "grain"
+      ],
+      "counts": {
+        "basic": 664,
+        "bsbi": 664,
+        "spimi": 664
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q03",
+      "query": "trade",
+      "mode": "SINGLE",
+      "terms": [
+        "trade"
+      ],
+      "counts": {
+        "basic": 1940,
+        "bsbi": 1940,
+        "spimi": 1940
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q03",
+      "query": "trade deficit",
+      "mode": "AND",
+      "terms": [
+        "trade",
+        "deficit"
+      ],
+      "counts": {
+        "basic": 335,
+        "bsbi": 335,
+        "spimi": 335
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q03",
+      "query": "trade deficit",
+      "mode": "OR",
+      "terms": [
+        "trade",
+        "deficit"
+      ],
+      "counts": {
+        "basic": 2240,
+        "bsbi": 2240,
+        "spimi": 2240
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q04",
+      "query": "company",
+      "mode": "SINGLE",
+      "terms": [
+        "company"
+      ],
+      "counts": {
+        "basic": 5083,
+        "bsbi": 5083,
+        "spimi": 5083
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q04",
+      "query": "company acquisition",
+      "mode": "AND",
+      "terms": [
+        "company",
+        "acquisition"
+      ],
+      "counts": {
+        "basic": 434,
+        "bsbi": 434,
+        "spimi": 434
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q04",
+      "query": "company acquisition",
+      "mode": "OR",
+      "terms": [
+        "company",
+        "acquisition"
+      ],
+      "counts": {
+        "basic": 5478,
+        "bsbi": 5478,
+        "spimi": 5478
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q05",
+      "query": "net",
+      "mode": "SINGLE",
+      "terms": [
+        "net"
+      ],
+      "counts": {
+        "basic": 3364,
+        "bsbi": 3364,
+        "spimi": 3364
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q05",
+      "query": "net income",
+      "mode": "AND",
+      "terms": [
+        "net",
+        "income"
+      ],
+      "counts": {
+        "basic": 342,
+        "bsbi": 342,
+        "spimi": 342
+      },
+      "consistent": true
+    },
+    {
+      "query_id": "Q05",
+      "query": "net income",
+      "mode": "OR",
+      "terms": [
+        "net",
+        "income"
+      ],
+      "counts": {
+        "basic": 3727,
+        "bsbi": 3727,
+        "spimi": 3727
+      },
+      "consistent": true
+    }
+  ],
+  "note": "Full semantic comparison against the basic index; scripts/verify_hw5.py separately checks a direct corpus oracle."
+}

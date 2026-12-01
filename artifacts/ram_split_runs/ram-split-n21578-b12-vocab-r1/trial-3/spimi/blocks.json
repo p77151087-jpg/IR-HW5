@@ -1,0 +1,35 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 13402593,
+    "documents": 10934,
+    "tokens": 997091,
+    "postings": 685310,
+    "vocabulary": 43691,
+    "file_bytes": 4034328
+  },
+  {
+    "block": 2,
+    "file": "partial/block-00002.jsonl",
+    "reason": "ram_budget",
+    "block_bytes": 12582929,
+    "documents": 9429,
+    "tokens": 828802,
+    "postings": 572638,
+    "vocabulary": 45089,
+    "file_bytes": 4059936
+  },
+  {
+    "block": 3,
+    "file": "partial/block-00003.jsonl",
+    "reason": "end_of_input",
+    "block_bytes": 2444902,
+    "documents": 1216,
+    "tokens": 85854,
+    "postings": 59549,
+    "vocabulary": 12188,
+    "file_bytes": 521804
+  }
+]

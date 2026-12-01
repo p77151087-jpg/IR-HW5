@@ -1,0 +1,22 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "documents": 486,
+    "pairs": 50000,
+    "postings": 33843,
+    "vocabulary": 8825,
+    "bytes": 207088,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 2,
+    "file": "partial/block-00002.jsonl",
+    "documents": 515,
+    "pairs": 43376,
+    "postings": 30015,
+    "vocabulary": 7950,
+    "bytes": 193359,
+    "reason": "end_of_input"
+  }
+]

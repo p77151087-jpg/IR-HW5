@@ -1,0 +1,192 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "documents": 486,
+    "pairs": 50000,
+    "postings": 33843,
+    "vocabulary": 8825,
+    "bytes": 207088,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 2,
+    "file": "partial/block-00002.jsonl",
+    "documents": 602,
+    "pairs": 50000,
+    "postings": 34657,
+    "vocabulary": 8602,
+    "bytes": 222886,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 3,
+    "file": "partial/block-00003.jsonl",
+    "documents": 617,
+    "pairs": 50000,
+    "postings": 34338,
+    "vocabulary": 8606,
+    "bytes": 252232,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 4,
+    "file": "partial/block-00004.jsonl",
+    "documents": 561,
+    "pairs": 50000,
+    "postings": 34551,
+    "vocabulary": 8724,
+    "bytes": 254351,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 5,
+    "file": "partial/block-00005.jsonl",
+    "documents": 612,
+    "pairs": 50000,
+    "postings": 34737,
+    "vocabulary": 8946,
+    "bytes": 257575,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 6,
+    "file": "partial/block-00006.jsonl",
+    "documents": 566,
+    "pairs": 50000,
+    "postings": 34550,
+    "vocabulary": 8713,
+    "bytes": 254428,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 7,
+    "file": "partial/block-00007.jsonl",
+    "documents": 546,
+    "pairs": 50000,
+    "postings": 34338,
+    "vocabulary": 8716,
+    "bytes": 253356,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 8,
+    "file": "partial/block-00008.jsonl",
+    "documents": 563,
+    "pairs": 50000,
+    "postings": 34467,
+    "vocabulary": 8789,
+    "bytes": 254581,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 9,
+    "file": "partial/block-00009.jsonl",
+    "documents": 530,
+    "pairs": 50000,
+    "postings": 33967,
+    "vocabulary": 8380,
+    "bytes": 248156,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 10,
+    "file": "partial/block-00010.jsonl",
+    "documents": 458,
+    "pairs": 50000,
+    "postings": 34174,
+    "vocabulary": 8629,
+    "bytes": 251658,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 11,
+    "file": "partial/block-00011.jsonl",
+    "documents": 566,
+    "pairs": 50000,
+    "postings": 34375,
+    "vocabulary": 8679,
+    "bytes": 253145,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 12,
+    "file": "partial/block-00012.jsonl",
+    "documents": 560,
+    "pairs": 50000,
+    "postings": 34554,
+    "vocabulary": 8802,
+    "bytes": 255164,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 13,
+    "file": "partial/block-00013.jsonl",
+    "documents": 575,
+    "pairs": 50000,
+    "postings": 34199,
+    "vocabulary": 8790,
+    "bytes": 253259,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 14,
+    "file": "partial/block-00014.jsonl",
+    "documents": 583,
+    "pairs": 50000,
+    "postings": 34518,
+    "vocabulary": 8773,
+    "bytes": 254788,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 15,
+    "file": "partial/block-00015.jsonl",
+    "documents": 504,
+    "pairs": 50000,
+    "postings": 34556,
+    "vocabulary": 8642,
+    "bytes": 253666,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 16,
+    "file": "partial/block-00016.jsonl",
+    "documents": 538,
+    "pairs": 50000,
+    "postings": 34553,
+    "vocabulary": 8807,
+    "bytes": 255273,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 17,
+    "file": "partial/block-00017.jsonl",
+    "documents": 557,
+    "pairs": 50000,
+    "postings": 34222,
+    "vocabulary": 8496,
+    "bytes": 250619,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 18,
+    "file": "partial/block-00018.jsonl",
+    "documents": 503,
+    "pairs": 50000,
+    "postings": 34020,
+    "vocabulary": 8512,
+    "bytes": 249713,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 19,
+    "file": "partial/block-00019.jsonl",
+    "documents": 91,
+    "pairs": 7381,
+    "postings": 5151,
+    "vocabulary": 2553,
+    "bytes": 48957,
+    "reason": "end_of_input"
+  }
+]

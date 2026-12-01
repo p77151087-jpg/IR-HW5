@@ -290,7 +290,7 @@ def _build_example(candidates, ram_id):
     build_walkthrough(run, ram_run=ram_run)
 
 
-def build_page(manifest, candidates, ram_id=None):
+def build_page(manifest, candidates, ram_id=None, *, allow_index_build=True):
     _build_example(candidates, ram_id)
     if candidates or ram_id is not None:
         st.divider()
@@ -309,6 +309,10 @@ def build_page(manifest, candidates, ram_id=None):
             st.write("第一塊看到 oil 就加進文件 1。第二次看到 oil 時，清單已有 1。寫出各塊再合併。")
         st.markdown("**三種方法得到同樣的清單**　`gold → [2]`　`oil → [1, 2]`　`rice → [1]`")
         st.caption("例如查 oil，三份索引都會找出文件 1 和 2。這就是「建立相同索引」的意思。各檔的詞可以用不同順序存放。")
+
+    if not allow_index_build:
+        st.info("雲端版可瀏覽已完成的建置步驟。新的索引實驗請在本機版啟動。")
+        return
 
     with st.expander("建立新實驗", expanded=not candidates and ram_id is None):
         st.caption("這裡依條目門檻建立新實驗。三種方法用同一批文件。按「開始建置索引」才會開始。")
@@ -1135,7 +1139,7 @@ def query_page(candidates):
         st.error(f"無法讀取查詢頁需要的資料。{error}")
 
 
-def main():
+def main(*, allow_index_build=True):
     st.set_page_config(page_title="Reuters Index Lab · IR HW5", page_icon="🗂️", layout="wide")
     st.markdown(CSS, unsafe_allow_html=True)
     with st.sidebar:
@@ -1197,7 +1201,11 @@ def main():
             clear_run_verifications()
             st.rerun()
         st.divider()
-        st.caption("本機離線語料\n\n只在明確開始建置時執行新實驗。")
+        if allow_index_build:
+            st.caption("本機離線語料\n\n只在明確開始建置時執行新實驗。")
+        else:
+            st.caption("Reuters-21578, Distribution 1.0｜僅供研究用途。"
+                       "[UCI 語料來源](https://archive.ics.uci.edu/dataset/137/reuters+21578+text+categorization+collection)")
     run = verified_runs[0] if verified_runs else None
     st.markdown('<div class="eyebrow">REUTERS-21578 / INVERTED INDEX</div>', unsafe_allow_html=True)
     title, subtitle = PAGE_COPY[page]
@@ -1207,7 +1215,7 @@ def main():
         if page == "資料概況":
             data_page(manifest, run)
         elif page == "索引建置":
-            build_page(manifest, candidates, build_ram_id)
+            build_page(manifest, candidates, build_ram_id, allow_index_build=allow_index_build)
         elif page == "效能比較":
             performance_page(runs, ram_runs, candidates)
         else:

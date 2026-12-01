@@ -1,0 +1,455 @@
+{
+  "status": "complete",
+  "run_id": "reference-n21578-c500000-r3",
+  "created_at_utc": "2026-11-13T02:29:58.921442+00:00",
+  "config": {
+    "document_limit": 21578,
+    "block_docs": 1000,
+    "capacity": 500000,
+    "merge_fan_in": 16
+  },
+  "dataset_sha256": "e086d597efcc71d9399414c7264cece1d285ebdda65619d33b882cccced3408f",
+  "dataset_manifest_sha256": "ad5b88c7283109ddbf6ed183d720325215964d575b0000d1886609d777441c86",
+  "preprocessing_sha256": {
+    "ir_hw5/text.py": "32393f9f77d17ed052d0e566b4c1785a2d5eecb3bddb749dcc8f24504496a870",
+    "resources/stopwords.json": "d907482b2aabc0443ae05c95e0c9685ef6f8ff8789370a34c004a498d1abc406"
+  },
+  "source_sha256": {
+    "ir_hw5/indexing.py": "855138e1d28bce840a0de8b922731802c6f0f095e3443d004807e74ef3ef4e1d",
+    "ir_hw5/search.py": "c1aa9c2e131fcf831289edaa10c893e76e5932631132a81fbcdceac913560633",
+    "ir_hw5/text.py": "32393f9f77d17ed052d0e566b4c1785a2d5eecb3bddb749dcc8f24504496a870",
+    "ir_hw5/data.py": "7b9bd1905a646bc05d7e5668cf605d930571f20ab06f8307792033213ce07aa8",
+    "ir_hw5/experiments.py": "0def5c57fe6fe2e3b9f88aa788a3fc3e155e811cb72ad678ddfcde724196fd55",
+    "ir_hw5/worker.py": "212ebab45ca50bef020d8da6c243929c905095e88e9d8b8f06024b8820497b83",
+    "ir_hw5/io.py": "0f927989bd6622552178daee4fa6e4395884cee8e0c540224538c51de5abe32d",
+    "ir_hw5/catalog.py": "de0a5d84f90004c8749262cda3da28d3ca1dc2fc081d3292de507861cfcef0b4",
+    "resources/stopwords.json": "d907482b2aabc0443ae05c95e0c9685ef6f8ff8789370a34c004a498d1abc406",
+    "resources/queries.json": "09b0b54b5772a10f6e41ace64ad9d1f6cfe61042ea98ae9e27d56ba5c60a1bc4"
+  },
+  "versions": {
+    "regex": "2026.9.29",
+    "psutil": "7.2.2",
+    "streamlit": "1.66.0"
+  },
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "logical_cpus": 16
+  },
+  "method_order": [
+    "spimi",
+    "basic",
+    "bsbi"
+  ],
+  "methods": {
+    "spimi": {
+      "status": "complete",
+      "algorithm": "spimi",
+      "documents": 21578,
+      "tokens": 1911747,
+      "vocabulary": 66599,
+      "postings": 1317470,
+      "blocks": 22,
+      "intermediate_files": 25,
+      "intermediate_bytes": 27463255,
+      "index_bytes": 8146469,
+      "dictionary_bytes": 3929943,
+      "final_index_bytes": 12076412,
+      "build_seconds": 6.356718299997738,
+      "config": {
+        "block_docs": 1000,
+        "capacity": 500000,
+        "merge_fan_in": 16
+      },
+      "merge_passes": 2,
+      "capacity_unit": "posting entries",
+      "memory_limit_note": "Entry budget only; global maps, one-document tokenization and per-term merge buffers remain outside it.",
+      "output_order": "lexicographic term order",
+      "pid": 19308,
+      "baseline_rss_bytes": 25751552,
+      "peak_rss_bytes": 91668480,
+      "rss_delta_bytes": 65916928,
+      "rss_measurement": "Windows process peak working set",
+      "memory_note": "Total fresh Python process RSS, including interpreter, imports and buffers; delta is peak minus pre-build RSS, not exact object allocation.",
+      "timing_note": "build_seconds includes sequential JSONL read, tokenization, indexing, partial writes, merge and final dictionary; excludes process startup and fingerprint verification.",
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26200-SP0"
+    },
+    "basic": {
+      "status": "complete",
+      "algorithm": "basic",
+      "documents": 21578,
+      "tokens": 1911747,
+      "vocabulary": 66599,
+      "postings": 1317470,
+      "blocks": 1,
+      "intermediate_files": 0,
+      "intermediate_bytes": 0,
+      "index_bytes": 8146469,
+      "dictionary_bytes": 3929943,
+      "final_index_bytes": 12076412,
+      "build_seconds": 3.0216379999910714,
+      "config": {
+        "block_docs": 1000,
+        "capacity": 500000,
+        "merge_fan_in": 16
+      },
+      "merge_passes": 0,
+      "capacity_unit": "unbounded basic baseline",
+      "memory_limit_note": "Entry budget only; global maps, one-document tokenization and per-term merge buffers remain outside it.",
+      "output_order": "lexicographic term order",
+      "pid": 28408,
+      "baseline_rss_bytes": 26177536,
+      "peak_rss_bytes": 183394304,
+      "rss_delta_bytes": 157216768,
+      "rss_measurement": "Windows process peak working set",
+      "memory_note": "Total fresh Python process RSS, including interpreter, imports and buffers; delta is peak minus pre-build RSS, not exact object allocation.",
+      "timing_note": "build_seconds includes sequential JSONL read, tokenization, indexing, partial writes, merge and final dictionary; excludes process startup and fingerprint verification.",
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26200-SP0"
+    },
+    "bsbi": {
+      "status": "complete",
+      "algorithm": "bsbi",
+      "documents": 21578,
+      "tokens": 1911747,
+      "vocabulary": 66599,
+      "postings": 1317470,
+      "blocks": 22,
+      "intermediate_files": 25,
+      "intermediate_bytes": 25672425,
+      "index_bytes": 8146469,
+      "dictionary_bytes": 3945684,
+      "final_index_bytes": 12092153,
+      "build_seconds": 6.895613000000594,
+      "config": {
+        "block_docs": 1000,
+        "capacity": 500000,
+        "merge_fan_in": 16
+      },
+      "merge_passes": 2,
+      "capacity_unit": "term-document pairs",
+      "memory_limit_note": "Entry budget only; global maps, one-document tokenization and per-term merge buffers remain outside it.",
+      "output_order": "stable global term-ID order",
+      "pid": 28528,
+      "baseline_rss_bytes": 25845760,
+      "peak_rss_bytes": 93896704,
+      "rss_delta_bytes": 68050944,
+      "rss_measurement": "Windows process peak working set",
+      "memory_note": "Total fresh Python process RSS, including interpreter, imports and buffers; delta is peak minus pre-build RSS, not exact object allocation.",
+      "timing_note": "build_seconds includes sequential JSONL read, tokenization, indexing, partial writes, merge and final dictionary; excludes process startup and fingerprint verification.",
+      "python": "3.12.14",
+      "platform": "Windows-11-10.0.26200-SP0"
+    }
+  },
+  "validation": {
+    "all_equal": true,
+    "semantic_sha256": {
+      "basic": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81",
+      "bsbi": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81",
+      "spimi": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81"
+    },
+    "query_cases": [
+      {
+        "query_id": "Q01",
+        "query": "crude",
+        "mode": "SINGLE",
+        "terms": [
+          "crude"
+        ],
+        "counts": {
+          "basic": 432,
+          "bsbi": 432,
+          "spimi": 432
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q01",
+        "query": "crude oil",
+        "mode": "AND",
+        "terms": [
+          "crude",
+          "oil"
+        ],
+        "counts": {
+          "basic": 379,
+          "bsbi": 379,
+          "spimi": 379
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q01",
+        "query": "crude oil",
+        "mode": "OR",
+        "terms": [
+          "crude",
+          "oil"
+        ],
+        "counts": {
+          "basic": 1528,
+          "bsbi": 1528,
+          "spimi": 1528
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q02",
+        "query": "wheat",
+        "mode": "SINGLE",
+        "terms": [
+          "wheat"
+        ],
+        "counts": {
+          "basic": 469,
+          "bsbi": 469,
+          "spimi": 469
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q02",
+        "query": "wheat grain",
+        "mode": "AND",
+        "terms": [
+          "wheat",
+          "grain"
+        ],
+        "counts": {
+          "basic": 173,
+          "bsbi": 173,
+          "spimi": 173
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q02",
+        "query": "wheat grain",
+        "mode": "OR",
+        "terms": [
+          "wheat",
+          "grain"
+        ],
+        "counts": {
+          "basic": 664,
+          "bsbi": 664,
+          "spimi": 664
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q03",
+        "query": "trade",
+        "mode": "SINGLE",
+        "terms": [
+          "trade"
+        ],
+        "counts": {
+          "basic": 1940,
+          "bsbi": 1940,
+          "spimi": 1940
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q03",
+        "query": "trade deficit",
+        "mode": "AND",
+        "terms": [
+          "trade",
+          "deficit"
+        ],
+        "counts": {
+          "basic": 335,
+          "bsbi": 335,
+          "spimi": 335
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q03",
+        "query": "trade deficit",
+        "mode": "OR",
+        "terms": [
+          "trade",
+          "deficit"
+        ],
+        "counts": {
+          "basic": 2240,
+          "bsbi": 2240,
+          "spimi": 2240
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q04",
+        "query": "company",
+        "mode": "SINGLE",
+        "terms": [
+          "company"
+        ],
+        "counts": {
+          "basic": 5083,
+          "bsbi": 5083,
+          "spimi": 5083
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q04",
+        "query": "company acquisition",
+        "mode": "AND",
+        "terms": [
+          "company",
+          "acquisition"
+        ],
+        "counts": {
+          "basic": 434,
+          "bsbi": 434,
+          "spimi": 434
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q04",
+        "query": "company acquisition",
+        "mode": "OR",
+        "terms": [
+          "company",
+          "acquisition"
+        ],
+        "counts": {
+          "basic": 5478,
+          "bsbi": 5478,
+          "spimi": 5478
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q05",
+        "query": "net",
+        "mode": "SINGLE",
+        "terms": [
+          "net"
+        ],
+        "counts": {
+          "basic": 3364,
+          "bsbi": 3364,
+          "spimi": 3364
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q05",
+        "query": "net income",
+        "mode": "AND",
+        "terms": [
+          "net",
+          "income"
+        ],
+        "counts": {
+          "basic": 342,
+          "bsbi": 342,
+          "spimi": 342
+        },
+        "consistent": true
+      },
+      {
+        "query_id": "Q05",
+        "query": "net income",
+        "mode": "OR",
+        "terms": [
+          "net",
+          "income"
+        ],
+        "counts": {
+          "basic": 3727,
+          "bsbi": 3727,
+          "spimi": 3727
+        },
+        "consistent": true
+      }
+    ],
+    "note": "Full semantic comparison against the basic index; scripts/verify_hw5.py separately checks a direct corpus oracle."
+  },
+  "completed_at_utc": "2026-11-13T02:30:18.007884+00:00",
+  "measurement_policy": "Fresh process per algorithm; streamed corpus read and preprocessing included; shared OS cache; no compression.",
+  "artifacts_sha256": {
+    "basic/blocks.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "basic/dictionary.json": "c655411d55c597d0c6c13a06faecd488a2ef3a22730fd6fe88ae6d629d1d4a45",
+    "basic/index.jsonl": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81",
+    "basic/measurement.json": "4dfd70409ab42ff87961a9f823019c8d0c7241f93fecf48d65c1f3fb788fe91c",
+    "basic/stats.json": "ff23bb85eab4f6de09e781d2173d9bb693e3c4a90a794adb6edd9464860648a4",
+    "basic/status.json": "3e0f75c116bd9819e376aabd45aa20f5e92e59ef37176fbbdbee65f661e0b374",
+    "basic/trace.json": "ef197824372de16fa702339d64828db1f61c426246ac5d1de9e070c8d81c4fb0",
+    "bsbi/blocks.json": "bf086a9c83aae3541ec0faa07a257130c4d0378cc1e70746d1cc9b12b0291323",
+    "bsbi/dictionary.json": "c3c49667c5a8c1b0c1da6dce67d6165b1ced11de78c584328c635128add4d584",
+    "bsbi/index.jsonl": "fdda5d33bab1808ae651657c8b6cb54656c3c25f282b7aea6ebef776f6244fdf",
+    "bsbi/measurement.json": "62b36eb7a8b470c9d7c5d5a0172f79da6bf80a8344658b66d2817525a23faabb",
+    "bsbi/merge/pass-01-00001.jsonl": "45183a9543ab157e422803d75bb631750423e240f9ca43d411660ac0db599758",
+    "bsbi/merge/pass-01-00002.jsonl": "ba6af8446eb5a066d7d5f48d5b3e2d73508487a38c009556d25b5602596463f8",
+    "bsbi/merge/pass-02-00001.jsonl": "ed311f91a55298de741fdcb816be4a64728da55ed57eb92fd6d9643d04476a17",
+    "bsbi/partial/block-00001.jsonl": "244e4e7e815a9270961e36d1caf9c976f487957107a494f59e1d71cf32a91480",
+    "bsbi/partial/block-00002.jsonl": "142aa50e639fe62a626bdad20c77615d64de0646edef2bd03544c5b609281a74",
+    "bsbi/partial/block-00003.jsonl": "299478eb798a511067f85b223c4f4d0a1c7e3a8b3c3e3d1247621e5f9c7c80c3",
+    "bsbi/partial/block-00004.jsonl": "06710365082734a6e2cf59bf3ce1791cfb0f4ef694b81d3abfc975f51ad40b1d",
+    "bsbi/partial/block-00005.jsonl": "3d3834f40ffd9f1071c3cacbfdd2c612ee37092e880d10518ba44b8872834970",
+    "bsbi/partial/block-00006.jsonl": "426a884b3f9a8a6dc3b117f19e26317f1e854068d851e2471d1ec861b307b5ca",
+    "bsbi/partial/block-00007.jsonl": "0b86e94bf371a54ce53acabc858fc7ddd271b4c23894d1e350a1a143a2ae0b0a",
+    "bsbi/partial/block-00008.jsonl": "c3ea1e866c306139cf5b3acbb87a807fc3ea3682466556ab2cdd8d7485630ad4",
+    "bsbi/partial/block-00009.jsonl": "06b69322b74e0b9ca79d8727d91568254db23f77aaa7a14efe30cf6522ec780a",
+    "bsbi/partial/block-00010.jsonl": "ae7a688c6eb643e83560948d17b939a978345150b0689041213749e01864ff1f",
+    "bsbi/partial/block-00011.jsonl": "5521e525ebd8cbfda111e34806da0dfb264d418975f78a9dcb6a2cad5ac3002e",
+    "bsbi/partial/block-00012.jsonl": "53457f33268d140afac3223ad7d985de225a6b0ade13e59234ee6656264dee9c",
+    "bsbi/partial/block-00013.jsonl": "31ea20c37c499aa76a132bc60e2c17e4a15e0aa16d7ffa9454759be60bf9e569",
+    "bsbi/partial/block-00014.jsonl": "be79cbe469e225e5a2b80c29827ed15049102e1fa7a4eef41861b1e1d7bbe460",
+    "bsbi/partial/block-00015.jsonl": "cbcb6855dc04703f65db4e95f52a651ad66a967c58051ff8e76e7f658c2bc967",
+    "bsbi/partial/block-00016.jsonl": "876bbcc86ba156daacd350997461c0549833593104d6d5bac448497e125294e7",
+    "bsbi/partial/block-00017.jsonl": "2d99a3c30a4dd3b70c6f23f0e6ffab7e9159a981781865e06c65e1c607b53947",
+    "bsbi/partial/block-00018.jsonl": "4dfdf6c5795947aa0ce099ff22b61ddcc6a5b5d72f33423a83678fc9b49a7a81",
+    "bsbi/partial/block-00019.jsonl": "2f814fa8f90c9f445b03ec4470c6016d7c99c0bf8cb2ddae0e03f7938d6f0231",
+    "bsbi/partial/block-00020.jsonl": "3ea2fc626950d4ee96ef4caeaed2817491606e469def290f86361a6c747488b6",
+    "bsbi/partial/block-00021.jsonl": "5f8e6fb87bd75e13aebddff23ca1cd1cce5026f07b486966634e41385ab6ba78",
+    "bsbi/partial/block-00022.jsonl": "c05d4206a88536b45637624800e292ad19bb599c48beb176e9efe9f9229fb38d",
+    "bsbi/stats.json": "0233ec6ffb46e4a8dfad379fc2a144a49bbe3ceec98a196a6b49a53878fe1e0e",
+    "bsbi/status.json": "1ba84b2a0a40e5e70c127c3d8e100d3f49cdbe88118ec959e1ed70b679cfe98f",
+    "bsbi/trace.json": "67a4689c960b079f15f2599c072719c7b3539518ce897566c9fcd734b46caea0",
+    "comparison.csv": "36ad35bc9dd8dd153417f2e2bee46a65c8900e01011f0efcf4dda7bbd9b8b226",
+    "query_validation.csv": "3755f588448c3642d34365caa851cfca287876f3c28916f8d47dd4361f8ff81f",
+    "REPORT.md": "9ebd0e7fc3bc8266127d653a11098f1a72644068e2ec58ef994f4eee346f4c13",
+    "spimi/blocks.json": "de24286c8511dff462e3e96b09f89b8b8c488eb41600187cd51637dd6a52f176",
+    "spimi/dictionary.json": "c655411d55c597d0c6c13a06faecd488a2ef3a22730fd6fe88ae6d629d1d4a45",
+    "spimi/index.jsonl": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81",
+    "spimi/measurement.json": "06f4dbec186500b986f2955a0219af8d02fb8f4c74a230ff7aafc62a30c0e763",
+    "spimi/merge/pass-01-00001.jsonl": "8fe0a97412d1272c478a14736ddc6f255ccd848bea136b5adf170469ca866fe2",
+    "spimi/merge/pass-01-00002.jsonl": "78d8be60db6cc8ba29104544a73ef6d4bb5f25fa63ecfec024081d231496f68d",
+    "spimi/merge/pass-02-00001.jsonl": "3f54df34c7ba2904d49ab3db0c05f9ceb68bf34cfe56c951ce462279764ade81",
+    "spimi/partial/block-00001.jsonl": "5329a74261a42b92b1aaff7c38766a0941f2107b4c467896603f7fc82d747586",
+    "spimi/partial/block-00002.jsonl": "b87873f7cb47d69787f11c9d97d772afc0c72740a4b1a5d472369834ee39c8ec",
+    "spimi/partial/block-00003.jsonl": "e353b09ad02e46c334874c9dac1ded328a3db6994ce956930f48c77e3b18c0e3",
+    "spimi/partial/block-00004.jsonl": "8685e1ee8ddbd5b81fdc43c249241e0b4e955e64ff89ba80fd125b8bca1ac053",
+    "spimi/partial/block-00005.jsonl": "bd88987631a85424e76f45c6662f1d42aad935f04eccb303dec7856a8b0753db",
+    "spimi/partial/block-00006.jsonl": "196f22a4ba1742201933f410c86dd82822f8e4928f30bb9ae06ae40d731a571b",
+    "spimi/partial/block-00007.jsonl": "365be34049b6c323758d2e2c63aac37f505f8f7f4fbf73409ede0d758e87b3cc",
+    "spimi/partial/block-00008.jsonl": "ba522fa7e446729b6876809bb7fa58794049d95c2809a690fa3e0fe3fa4e2a39",
+    "spimi/partial/block-00009.jsonl": "7a13bfa0547ace65dee6318feca829c014a8cfaa0a3cdf3cecf0e7b3b26e1b3d",
+    "spimi/partial/block-00010.jsonl": "fbb3a77f22e05f0b006b3040ff0df958d195f9a1fed7f215b5489f53b5822339",
+    "spimi/partial/block-00011.jsonl": "9d1e93f04f95db087b114f35c088a5a22e099cf937e2221faaeceb378ce60648",
+    "spimi/partial/block-00012.jsonl": "2eba4484ed71cd8497f59c218d190daa732364b2d8e81c18484ac814f0c6b06a",
+    "spimi/partial/block-00013.jsonl": "8320077dd12f1ba92eb709150ce69188d45c421b34b2be029e22ea90096ced9f",
+    "spimi/partial/block-00014.jsonl": "c4009cab291e38f50e0eb5b386fe5d10a1b5e16c076ed0f37ade129bb6360ebf",
+    "spimi/partial/block-00015.jsonl": "119893b93d05a25a4f842a7d95d1ea19357cf806001f3fa937b7cd2d8d89b0c3",
+    "spimi/partial/block-00016.jsonl": "16b71c30e2e88bf8eb8035b6f220bd743e45318dce97294c152ab7063ac229b3",
+    "spimi/partial/block-00017.jsonl": "7dc3ceb028624c1706de5a02e679dcc26f68472e8533c727505b5043b45d23a2",
+    "spimi/partial/block-00018.jsonl": "3f5c63eb0002dcb5f5c6909379f6ee4a5ffec074f063ca57f953c6c38bbef34e",
+    "spimi/partial/block-00019.jsonl": "27a7afbaf7d4aa32109af5f0edaa443a00e7a417a9f40747b9f75ad072957b04",
+    "spimi/partial/block-00020.jsonl": "cd5802aec28d25bdc2a97e207bfb84be7933c39c100c5d72c52858d4d3e8d109",
+    "spimi/partial/block-00021.jsonl": "33a47143540da4aa57870ac23cd6daba5b012bb3faee1052e0e1e8acaabf7940",
+    "spimi/partial/block-00022.jsonl": "9469ce56f1a61151a02d2f67c70213293cdba93ad558cb34707bd5730e05d068",
+    "spimi/stats.json": "4ca8733ca44e398ecf49cc03b674c583503ce5caf212983aed8be19f65b39dc5",
+    "spimi/status.json": "6591462f16ccba6bb4cc9f9f17dfdcb5b059df5f26e85a86cee0787e796eb81c",
+    "spimi/trace.json": "107abbddeeb07d16b1ca04369bfd8a04336b78368c234aa2b68534108d94ec2f",
+    "validation.json": "96dfc2ab6b728ebf4fd9642a3d02db6c3f9fd1edfb4ba24b885e03f6ff51b826"
+  }
+}

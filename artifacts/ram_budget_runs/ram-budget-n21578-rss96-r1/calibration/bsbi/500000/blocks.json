@@ -1,0 +1,42 @@
+[
+  {
+    "block": 1,
+    "file": "partial/block-00001.jsonl",
+    "documents": 5532,
+    "pairs": 500000,
+    "postings": 343559,
+    "vocabulary": 30651,
+    "bytes": 1942797,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 2,
+    "file": "partial/block-00002.jsonl",
+    "documents": 5438,
+    "pairs": 500000,
+    "postings": 343724,
+    "vocabulary": 30409,
+    "bytes": 2077550,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 3,
+    "file": "partial/block-00003.jsonl",
+    "documents": 5809,
+    "pairs": 500000,
+    "postings": 344975,
+    "vocabulary": 35192,
+    "bytes": 2412807,
+    "reason": "pair_capacity"
+  },
+  {
+    "block": 4,
+    "file": "partial/block-00004.jsonl",
+    "documents": 4802,
+    "pairs": 411747,
+    "postings": 285236,
+    "vocabulary": 28853,
+    "bytes": 1991182,
+    "reason": "end_of_input"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "method": "basic",
+  "sample_interval_ms": 5,
+  "phases": {
+    "input": {
+      "elapsed_ns": 3247444700,
+      "peak_rss_bytes": 130007040,
+      "rss_samples": 290
+    },
+    "collect": {
+      "elapsed_ns": 1273158700,
+      "peak_rss_bytes": 130023424,
+      "rss_samples": 2
+    },
+    "block_sort": {
+      "elapsed_ns": 0,
+      "peak_rss_bytes": null,
+      "rss_samples": 0
+    },
+    "spill": {
+      "elapsed_ns": 0,
+      "peak_rss_bytes": null,
+      "rss_samples": 0
+    },
+    "merge": {
+      "elapsed_ns": 0,
+      "peak_rss_bytes": null,
+      "rss_samples": 0
+    },
+    "final": {
+      "elapsed_ns": 1247421600,
+      "peak_rss_bytes": 187088896,
+      "rss_samples": 72
+    },
+    "overhead": {
+      "elapsed_ns": 64650400,
+      "peak_rss_bytes": 35532800,
+      "rss_samples": 2
+    }
+  }
+}

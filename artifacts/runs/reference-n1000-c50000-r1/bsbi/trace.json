@@ -1,0 +1,547 @@
+{
+  "algorithm": "bsbi",
+  "raw_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      15,
+      1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      19,
+      1
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      21,
+      1
+    ]
+  ],
+  "sorted_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      275
+    ],
+    [
+      1,
+      275
+    ],
+    [
+      1,
+      275
+    ],
+    [
+      1,
+      275
+    ],
+    [
+      1,
+      275
+    ],
+    [
+      1,
+      275
+    ],
+    [
+      1,
+      275
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      180
+    ],
+    [
+      2,
+      180
+    ],
+    [
+      2,
+      205
+    ]
+  ],
+  "term_id_examples": [
+    {
+      "term_id": 0,
+      "term": "bahia"
+    },
+    {
+      "term_id": 1,
+      "term": "cocoa"
+    },
+    {
+      "term_id": 2,
+      "term": "review"
+    },
+    {
+      "term_id": 3,
+      "term": "showers"
+    },
+    {
+      "term_id": 4,
+      "term": "continued"
+    },
+    {
+      "term_id": 5,
+      "term": "throughout"
+    },
+    {
+      "term_id": 6,
+      "term": "week"
+    },
+    {
+      "term_id": 7,
+      "term": "zone"
+    },
+    {
+      "term_id": 8,
+      "term": "alleviating"
+    },
+    {
+      "term_id": 9,
+      "term": "drought"
+    },
+    {
+      "term_id": 10,
+      "term": "since"
+    },
+    {
+      "term_id": 11,
+      "term": "early"
+    },
+    {
+      "term_id": 12,
+      "term": "january"
+    },
+    {
+      "term_id": 13,
+      "term": "improving"
+    },
+    {
+      "term_id": 14,
+      "term": "prospects"
+    },
+    {
+      "term_id": 15,
+      "term": "coming"
+    },
+    {
+      "term_id": 16,
+      "term": "temporao"
+    },
+    {
+      "term_id": 17,
+      "term": "although"
+    },
+    {
+      "term_id": 18,
+      "term": "normal"
+    },
+    {
+      "term_id": 19,
+      "term": "humidity"
+    },
+    {
+      "term_id": 20,
+      "term": "levels"
+    },
+    {
+      "term_id": 21,
+      "term": "not"
+    },
+    {
+      "term_id": 22,
+      "term": "restored"
+    },
+    {
+      "term_id": 23,
+      "term": "comissaria"
+    }
+  ],
+  "postings_sample": [
+    {
+      "term": "bahia",
+      "postings": [
+        1
+      ],
+      "df": 1
+    },
+    {
+      "term": "cocoa",
+      "postings": [
+        1,
+        275
+      ],
+      "df": 2
+    },
+    {
+      "term": "review",
+      "postings": [
+        1,
+        180,
+        205,
+        236,
+        238,
+        247,
+        248,
+        295,
+        311,
+        342,
+        393,
+        409,
+        419,
+        436,
+        496,
+        570,
+        645,
+        672,
+        682,
+        712,
+        785,
+        819,
+        843,
+        862,
+        874,
+        876
+      ],
+      "df": 26
+    },
+    {
+      "term": "showers",
+      "postings": [
+        1
+      ],
+      "df": 1
+    },
+    {
+      "term": "continued",
+      "postings": [
+        1,
+        23,
+        28,
+        178,
+        227,
+        249,
+        252,
+        273,
+        345,
+        350,
+        358,
+        359,
+        360,
+        402,
+        562,
+        685,
+        710,
+        856,
+        891,
+        898,
+        915,
+        916,
+        921,
+        922,
+        998
+      ],
+      "df": 25
+    },
+    {
+      "term": "throughout",
+      "postings": [
+        1,
+        295,
+        408
+      ],
+      "df": 3
+    },
+    {
+      "term": "week",
+      "postings": [
+        1,
+        4,
+        16,
+        28,
+        30,
+        44,
+        46,
+        58,
+        59,
+        60,
+        69,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        92,
+        94,
+        99,
+        101,
+        102,
+        103,
+        104,
+        109,
+        111,
+        124,
+        133,
+        137,
+        178
+      ],
+      "df": 100
+    },
+    {
+      "term": "zone",
+      "postings": [
+        1,
+        273,
+        626,
+        630
+      ],
+      "df": 4
+    },
+    {
+      "term": "alleviating",
+      "postings": [
+        1
+      ],
+      "df": 1
+    },
+    {
+      "term": "drought",
+      "postings": [
+        1,
+        232,
+        249,
+        842,
+        875
+      ],
+      "df": 5
+    },
+    {
+      "term": "since",
+      "postings": [
+        1,
+        28,
+        29,
+        43,
+        47,
+        110,
+        122,
+        131,
+        144,
+        159,
+        178,
+        203,
+        209,
+        213,
+        218,
+        227,
+        230,
+        234,
+        235,
+        237,
+        240,
+        246,
+        252,
+        256,
+        257,
+        270,
+        302,
+        303,
+        308,
+        309
+      ],
+      "df": 74
+    },
+    {
+      "term": "early",
+      "postings": [
+        1,
+        12,
+        18,
+        49,
+        54,
+        79,
+        175,
+        190,
+        192,
+        219,
+        237,
+        246,
+        247,
+        276,
+        290,
+        300,
+        303,
+        320,
+        339,
+        411,
+        422,
+        500,
+        515,
+        564,
+        590,
+        639,
+        644,
+        674,
+        714,
+        717
+      ],
+      "df": 41
+    }
+  ],
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 362862
+    }
+  ],
+  "notes": [
+    "Capacity is an entry budget, not an RSS byte limit.",
+    "A large document can span multiple partial indexes; merge removes repeated docIDs.",
+    "BSBI retains a global term-to-ID map; SPIMI uses terms directly.",
+    "Merging retains one posting list per input and the current merged term list.",
+    "Tokenization materializes one document's tokens; document-ID validation retains a set of IDs."
+  ]
+}

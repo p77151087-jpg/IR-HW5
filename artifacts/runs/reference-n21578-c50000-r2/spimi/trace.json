@@ -1,0 +1,182 @@
+{
+  "algorithm": "spimi",
+  "raw_pairs": [],
+  "sorted_pairs": [],
+  "term_id_examples": [],
+  "postings_sample": [
+    {
+      "term": "0",
+      "postings": [
+        432,
+        1069,
+        1590,
+        1838,
+        2367,
+        2425,
+        2508,
+        2514,
+        2864,
+        3847,
+        4490,
+        5363,
+        5467,
+        5611,
+        5639,
+        5920,
+        6006,
+        6209,
+        6720,
+        7521,
+        7626,
+        9933,
+        9982,
+        9989,
+        10584,
+        11082,
+        11568,
+        12081,
+        13028,
+        13523
+      ],
+      "df": 77
+    },
+    {
+      "term": "0-7",
+      "postings": [
+        13439
+      ],
+      "df": 1
+    },
+    {
+      "term": "0-92",
+      "postings": [
+        5467
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.00",
+      "postings": [
+        14592
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.001",
+      "postings": [
+        13146
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.003",
+      "postings": [
+        6978,
+        7028
+      ],
+      "df": 2
+    },
+    {
+      "term": "0.00501",
+      "postings": [
+        14802
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.006910",
+      "postings": [
+        14802
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.006913",
+      "postings": [
+        14767,
+        14802
+      ],
+      "df": 2
+    },
+    {
+      "term": "0.006916",
+      "postings": [
+        11734
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.006920",
+      "postings": [
+        14802
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.007025",
+      "postings": [
+        17367
+      ],
+      "df": 1
+    }
+  ],
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl",
+        "partial/block-00003.jsonl",
+        "partial/block-00004.jsonl",
+        "partial/block-00005.jsonl",
+        "partial/block-00006.jsonl",
+        "partial/block-00007.jsonl",
+        "partial/block-00008.jsonl",
+        "partial/block-00009.jsonl",
+        "partial/block-00010.jsonl",
+        "partial/block-00011.jsonl",
+        "partial/block-00012.jsonl",
+        "partial/block-00013.jsonl",
+        "partial/block-00014.jsonl",
+        "partial/block-00015.jsonl",
+        "partial/block-00016.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 4777191
+    },
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00017.jsonl",
+        "partial/block-00018.jsonl",
+        "partial/block-00019.jsonl",
+        "partial/block-00020.jsonl",
+        "partial/block-00021.jsonl",
+        "partial/block-00022.jsonl",
+        "partial/block-00023.jsonl",
+        "partial/block-00024.jsonl",
+        "partial/block-00025.jsonl",
+        "partial/block-00026.jsonl",
+        "partial/block-00027.jsonl"
+      ],
+      "output_file": "merge/pass-01-00002.jsonl",
+      "bytes": 3703589
+    },
+    {
+      "pass": 2,
+      "input_files": [
+        "merge/pass-01-00001.jsonl",
+        "merge/pass-01-00002.jsonl"
+      ],
+      "output_file": "merge/pass-02-00001.jsonl",
+      "bytes": 8146469
+    }
+  ],
+  "notes": [
+    "Capacity is an entry budget, not an RSS byte limit.",
+    "A large document can span multiple partial indexes; merge removes repeated docIDs.",
+    "BSBI retains a global term-to-ID map; SPIMI uses terms directly.",
+    "Merging retains one posting list per input and the current merged term list.",
+    "Tokenization materializes one document's tokens; document-ID validation retains a set of IDs."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "algorithm": "spimi",
+  "documents": 21578,
+  "tokens": 1911747,
+  "vocabulary": 66599,
+  "postings": 1317470,
+  "block_budget_bytes": 8388608,
+  "max_block_bytes": 8388752,
+  "budget_flushes": 3,
+  "blocks": 4,
+  "intermediate_files": 5,
+  "intermediate_bytes": 17084989,
+  "final_index_bytes": 12076412,
+  "merge_fan_in": 16,
+  "merge_passes": 1,
+  "build_seconds": 17.37933140003588
+}

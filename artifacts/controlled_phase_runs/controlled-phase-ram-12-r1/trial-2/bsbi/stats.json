@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "algorithm": "bsbi",
+  "documents": 21578,
+  "tokens": 1911747,
+  "vocabulary": 66599,
+  "postings": 1317470,
+  "block_budget_bytes": 12582912,
+  "block_budget_scope": "block_and_term_table",
+  "max_block_bytes": 10747164,
+  "max_budget_used_bytes": 12654528,
+  "budget_flushes": 17,
+  "blocks": 18,
+  "intermediate_files": 21,
+  "intermediate_bytes": 25362219,
+  "final_index_bytes": 12092153,
+  "merge_fan_in": 16,
+  "merge_passes": 2,
+  "build_seconds": 7.749399299966171
+}

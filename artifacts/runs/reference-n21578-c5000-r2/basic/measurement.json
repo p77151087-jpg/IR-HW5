@@ -1,0 +1,16 @@
+{
+  "pid": 6304,
+  "baseline_rss_bytes": 25927680,
+  "peak_rss_bytes": 183992320,
+  "rss_delta_bytes": 158064640,
+  "rss_measurement": "Windows process peak working set",
+  "memory_note": "Total fresh Python process RSS, including interpreter, imports and buffers; delta is peak minus pre-build RSS, not exact object allocation.",
+  "timing_note": "build_seconds includes sequential JSONL read, tokenization, indexing, partial writes, merge and final dictionary; excludes process startup and fingerprint verification.",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "config": {
+    "block_docs": 1000,
+    "capacity": 5000,
+    "merge_fan_in": 16
+  }
+}

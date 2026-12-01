@@ -1,0 +1,28 @@
+{
+  "method": "spimi",
+  "sample_interval_ms": 5,
+  "sort_calls": 4,
+  "peak_rss_bytes": 89923584,
+  "phases": {
+    "block_sort": {
+      "elapsed_ns": 39532500,
+      "peak_rss_bytes": 37908480,
+      "rss_samples": 4
+    },
+    "spill": {
+      "elapsed_ns": 848829200,
+      "peak_rss_bytes": 37953536,
+      "rss_samples": 63
+    },
+    "merge": {
+      "elapsed_ns": 1593265800,
+      "peak_rss_bytes": 36261888,
+      "rss_samples": 105
+    },
+    "final": {
+      "elapsed_ns": 1069715500,
+      "peak_rss_bytes": 85262336,
+      "rss_samples": 62
+    }
+  }
+}

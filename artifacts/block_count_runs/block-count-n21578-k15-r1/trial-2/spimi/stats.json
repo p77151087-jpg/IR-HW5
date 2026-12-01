@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "algorithm": "spimi",
+  "documents": 21578,
+  "tokens": 1911747,
+  "vocabulary": 66599,
+  "postings": 1317470,
+  "blocks": 15,
+  "intermediate_files": 16,
+  "intermediate_bytes": 18472985,
+  "index_bytes": 8146469,
+  "dictionary_bytes": 3929943,
+  "final_index_bytes": 12076412,
+  "build_seconds": 5.843845400027931,
+  "config": {
+    "block_docs": 1439,
+    "capacity": 9223372036854775807,
+    "merge_fan_in": 16
+  },
+  "merge_passes": 1,
+  "capacity_unit": "posting entries",
+  "memory_limit_note": "Entry budget only; global maps, one-document tokenization and per-term merge buffers remain outside it.",
+  "output_order": "lexicographic term order"
+}

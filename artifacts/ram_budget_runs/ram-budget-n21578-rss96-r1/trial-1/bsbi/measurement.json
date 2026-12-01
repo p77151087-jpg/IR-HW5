@@ -1,0 +1,8 @@
+{
+  "baseline_rss_bytes": 26693632,
+  "peak_rss_bytes": 95932416,
+  "limit": {
+    "maximum_bytes": 100663296,
+    "flags": 6
+  }
+}

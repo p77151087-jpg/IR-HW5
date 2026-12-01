@@ -1,0 +1,18 @@
+{
+  "documents": 21578,
+  "vocabulary": 66599,
+  "tokens": 1911747,
+  "empty_documents": 1,
+  "split_counts": {
+    "train": 9603,
+    "unused": 8676,
+    "test": 3299
+  },
+  "documents_sha256": "e086d597efcc71d9399414c7264cece1d285ebdda65619d33b882cccced3408f",
+  "preprocessing_sha256": {
+    "ir_hw5/text.py": "32393f9f77d17ed052d0e566b4c1785a2d5eecb3bddb749dcc8f24504496a870",
+    "resources/stopwords.json": "d907482b2aabc0443ae05c95e0c9685ef6f8ff8789370a34c004a498d1abc406"
+  },
+  "offsets_sha256": "3b18f5c1c7638f44217eefcbb335e5997ea73999acbacee2b44c6771536acc88",
+  "scope": "All 21,578 documents; TITLE+BODY only, no topics/date/ID tokens."
+}

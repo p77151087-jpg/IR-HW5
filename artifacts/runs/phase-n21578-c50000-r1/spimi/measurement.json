@@ -1,0 +1,9 @@
+{
+  "pid": 12628,
+  "baseline_rss_bytes": 29011968,
+  "peak_rss_bytes": 93589504,
+  "rss_delta_bytes": 64577536,
+  "rss_measurement": "Windows process peak working set",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

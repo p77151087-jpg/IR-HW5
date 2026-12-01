@@ -1,0 +1,130 @@
+{
+  "algorithm": "spimi",
+  "raw_pairs": [],
+  "sorted_pairs": [],
+  "term_id_examples": [],
+  "postings_sample": [
+    {
+      "term": "0",
+      "postings": [
+        432
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.01",
+      "postings": [
+        829
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.025",
+      "postings": [
+        488
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.1",
+      "postings": [
+        213,
+        225,
+        432,
+        711,
+        870,
+        899,
+        974
+      ],
+      "df": 7
+    },
+    {
+      "term": "0.10",
+      "postings": [
+        337
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.2",
+      "postings": [
+        213,
+        330,
+        450,
+        839,
+        974
+      ],
+      "df": 5
+    },
+    {
+      "term": "0.24",
+      "postings": [
+        488
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.3",
+      "postings": [
+        432,
+        920
+      ],
+      "df": 2
+    },
+    {
+      "term": "0.37",
+      "postings": [
+        322
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.39",
+      "postings": [
+        1
+      ],
+      "df": 1
+    },
+    {
+      "term": "0.4",
+      "postings": [
+        213,
+        432,
+        920,
+        929
+      ],
+      "df": 4
+    },
+    {
+      "term": "0.5",
+      "postings": [
+        322,
+        354,
+        429,
+        432,
+        434,
+        899,
+        974
+      ],
+      "df": 7
+    }
+  ],
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 420538
+    }
+  ],
+  "notes": [
+    "Capacity is an entry budget, not an RSS byte limit.",
+    "A large document can span multiple partial indexes; merge removes repeated docIDs.",
+    "BSBI retains a global term-to-ID map; SPIMI uses terms directly.",
+    "Merging retains one posting list per input and the current merged term list.",
+    "Tokenization materializes one document's tokens; document-ID validation retains a set of IDs."
+  ]
+}

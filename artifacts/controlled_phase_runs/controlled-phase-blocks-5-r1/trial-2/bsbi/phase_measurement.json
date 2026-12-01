@@ -1,0 +1,41 @@
+{
+  "method": "bsbi",
+  "sample_interval_ms": 5,
+  "phases": {
+    "input": {
+      "elapsed_ns": 3908718500,
+      "peak_rss_bytes": 66748416,
+      "rss_samples": 313
+    },
+    "collect": {
+      "elapsed_ns": 946801800,
+      "peak_rss_bytes": 66748416,
+      "rss_samples": 7
+    },
+    "block_sort": {
+      "elapsed_ns": 1025088200,
+      "peak_rss_bytes": 67547136,
+      "rss_samples": 10
+    },
+    "spill": {
+      "elapsed_ns": 1451343800,
+      "peak_rss_bytes": 67387392,
+      "rss_samples": 81
+    },
+    "merge": {
+      "elapsed_ns": 2803751900,
+      "peak_rss_bytes": 65478656,
+      "rss_samples": 155
+    },
+    "final": {
+      "elapsed_ns": 2098099900,
+      "peak_rss_bytes": 108466176,
+      "rss_samples": 115
+    },
+    "overhead": {
+      "elapsed_ns": 51036700,
+      "peak_rss_bytes": 77557760,
+      "rss_samples": 3
+    }
+  }
+}

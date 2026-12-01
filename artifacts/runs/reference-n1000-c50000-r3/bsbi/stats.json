@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "algorithm": "bsbi",
+  "documents": 1000,
+  "tokens": 93376,
+  "vocabulary": 12509,
+  "postings": 63856,
+  "blocks": 2,
+  "intermediate_files": 3,
+  "intermediate_bytes": 763309,
+  "index_bytes": 420538,
+  "dictionary_bytes": 722516,
+  "final_index_bytes": 1143054,
+  "build_seconds": 0.5025127999979304,
+  "config": {
+    "block_docs": 1000,
+    "capacity": 50000,
+    "merge_fan_in": 16
+  },
+  "merge_passes": 1,
+  "capacity_unit": "term-document pairs",
+  "memory_limit_note": "Entry budget only; global maps, one-document tokenization and per-term merge buffers remain outside it.",
+  "output_order": "stable global term-ID order"
+}

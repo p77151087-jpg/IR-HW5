@@ -1,0 +1,26 @@
+{
+  "merge_stages": [
+    {
+      "pass": 1,
+      "input_files": [
+        "partial/block-00001.jsonl",
+        "partial/block-00002.jsonl",
+        "partial/block-00003.jsonl",
+        "partial/block-00004.jsonl",
+        "partial/block-00005.jsonl",
+        "partial/block-00006.jsonl",
+        "partial/block-00007.jsonl",
+        "partial/block-00008.jsonl",
+        "partial/block-00009.jsonl",
+        "partial/block-00010.jsonl",
+        "partial/block-00011.jsonl",
+        "partial/block-00012.jsonl",
+        "partial/block-00013.jsonl",
+        "partial/block-00014.jsonl",
+        "partial/block-00015.jsonl"
+      ],
+      "output_file": "merge/pass-01-00001.jsonl",
+      "bytes": 7865741
+    }
+  ]
+}
