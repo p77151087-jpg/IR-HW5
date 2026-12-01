@@ -8,7 +8,7 @@
 
 ### Streamlit Community Cloud
 
-雲端入口為 `codex/streamlit-cloud` 分支的 `cloud_app.py`，Python 版本為 3.12。網站提供完整語料瀏覽、索引建置步驟、效能比較和布林查詢。效能圖表取自已驗證的本機實驗。要建立新索引，請使用本機入口 `app.py`。
+雲端入口為 `codex/streamlit-cloud` 分支的 `cloud_app.py`，目前以 Python 3.14 執行。網站提供完整語料瀏覽、索引建置步驟、效能比較和布林查詢。效能圖表取自已驗證的本機實驗。要建立新索引，請使用本機入口 `app.py`。[開啟公開網站](https://p77151087-ir-hw5.streamlit.app/)
 
 此分支附帶 Reuters-21578, Distribution 1.0，供資訊檢索研究與作業展示。`data/reuters-21578/README.original.txt` 保留原分發說明，資料與各實驗的 manifest 保留 SHA256 供核對。[UCI 語料來源](https://archive.ics.uci.edu/dataset/137/reuters+21578+text+categorization+collection)
 
