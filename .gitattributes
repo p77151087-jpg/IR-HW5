@@ -1,0 +1,4 @@
+# Preserve byte-level SHA256 fingerprints across checkouts.
+ir_hw5/*.py text eol=lf
+resources/*.json text eol=lf
+scripts/*.py text eol=lf

@@ -1,0 +1,7 @@
+[
+  {"id":"Q01","text":"crude oil","label":"原油"},
+  {"id":"Q02","text":"wheat grain","label":"小麥與穀物"},
+  {"id":"Q03","text":"trade deficit","label":"貿易逆差"},
+  {"id":"Q04","text":"company acquisition","label":"公司收購"},
+  {"id":"Q05","text":"net income","label":"淨收益"}
+]
